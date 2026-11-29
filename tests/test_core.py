@@ -88,6 +88,16 @@ class AssistantTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             parse_query("tanesi")
 
+    def test_ability_question_fillers(self):
+        self.assertEqual(parse_query("son 24 saatteki supernovalari gosterebilir misin").kind, "supernova")
+        self.assertEqual(parse_query("son 3 gundeki asteroidleri gorebilir miyim").hours, 72)
+        with self.assertRaises(ValueError):
+            parse_query("son 24 saatteki olaylari gosterebilir misin bogus")
+        with self.assertRaises(ValueError):
+            parse_query("gosterebilir misin")
+        with self.assertRaises(ValueError):
+            parse_query("son 24 saatte supernova var miyim")
+
     def test_polite_question_fillers(self):
         self.assertEqual(parse_query("son 24 saatteki supernovalari listeler misin").kind, "supernova")
         self.assertEqual(parse_query("son 12 saatteki r bandindaki olaylari gosterir misiniz").band, "r")

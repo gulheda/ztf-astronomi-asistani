@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-11-29
+Çözümleyici "gösterebilir misin / listeleyebilir misiniz / görebilir miyim" gibi yeterlilik soru kalıplarını dolgu sayıyor ("bogus" gibi bilinmeyen sözcük ve "var" varlık sorusu reddedilmeye devam ediyor, birim testi eklendi). Değerlendirme seti 248'den 252 sorguya çıkarıldı (S153-S155, U97; beklenen davranış önce elle yazıldı, üç sorgu önceki gramerde reddediliyordu); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-11-28
 Çözümleyici "tanesi/tanesini" biçimlerini dolgu sayıyor ("son 24 saatteki olayların ilk 3 tanesi"; "bogus" gibi bilinmeyen sözcük reddedilmeye devam ediyor, birim testi eklendi). Değerlendirme seti 245'ten 248 sorguya çıkarıldı (S151, S152, U96; beklenen davranış önce elle yazıldı, iki sorgu önceki gramerde reddediliyordu); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 

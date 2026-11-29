@@ -249,6 +249,10 @@
     {"id": "U95", "text": "son 24 saatte supernova var mı", "reject": "parse", "note": "varlik sorusu desteklenmez; 'misin' dolgusu bunu gevsetmemeli"},
     {"id": "S151", "text": "son 24 saatteki olayların ilk 3 tanesi", "expect": {"hours": 24, "limit": 3}, "note": "'tanesi' dolgu"},
     {"id": "S152", "text": "son 12 saatteki r bandındaki supernovaların ilk 2 tanesini göster", "expect": {"hours": 12, "limit": 2, "kind": "supernova", "band": "r"}, "note": "'tanesini' dolgu + tur + bant"},
-    {"id": "U96", "text": "son 24 saatteki olayların ilk 3 tanesi bogus", "reject": "parse", "note": "'tanesi' tanindiktan sonra bilinmeyen sozcuk reddedilmeli"}
+    {"id": "U96", "text": "son 24 saatteki olayların ilk 3 tanesi bogus", "reject": "parse", "note": "'tanesi' tanindiktan sonra bilinmeyen sozcuk reddedilmeli"},
+    {"id": "S153", "text": "son 24 saatteki supernovaları gösterebilir misin", "expect": {"hours": 24, "kind": "supernova"}, "note": "yeterlilik kalibi 'gosterebilir misin' dolgu"},
+    {"id": "S154", "text": "son 12 saatteki g bandındaki olayları listeleyebilir misiniz", "expect": {"hours": 12, "band": "g"}, "note": "'listeleyebilir misiniz' dolgu + bant"},
+    {"id": "S155", "text": "son 3 gündeki asteroidleri görebilir miyim", "expect": {"hours": 72, "kind": "asteroid"}, "note": "'gorebilir miyim' dolgu"},
+    {"id": "U97", "text": "son 24 saatteki olayları gösterebilir misin bogus", "reject": "parse", "note": "yeterlilik kalibi tanindiktan sonra bilinmeyen sozcuk reddedilmeli"}
   ]
 }
