@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-01
+Çözümleyici "yakalanan / saptanan / görülen / algılanan" sıfat-fiillerini dolgu sayıyor ("son 24 saatte yakalanan supernovaları göster"; "bogus" gibi bilinmeyen sözcük reddedilmeye devam ediyor, birim testi eklendi). Değerlendirme seti 252'den 257 sorguya çıkarıldı (S156-S159, U98; beklenen davranış önce elle yazıldı, dört sorgu önceki gramerde reddediliyordu); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-11-29
 Çözümleyici "gösterebilir misin / listeleyebilir misiniz / görebilir miyim" gibi yeterlilik soru kalıplarını dolgu sayıyor ("bogus" gibi bilinmeyen sözcük ve "var" varlık sorusu reddedilmeye devam ediyor, birim testi eklendi). Değerlendirme seti 248'den 252 sorguya çıkarıldı (S153-S155, U97; beklenen davranış önce elle yazıldı, üç sorgu önceki gramerde reddediliyordu); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 
