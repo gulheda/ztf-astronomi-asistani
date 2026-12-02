@@ -62,6 +62,12 @@ def parse_query(text):
     dim = re.search(r"\ben\s+(sonuk|soluk|zayif)\b", text)
     if dim:
         raise ValueError("Sıralama desteklenmez: '%s'. Yalnızca 'en parlak' ve varsayılan yeni-önce sıralama kullanılabilir. Örnek: Son 24 saatteki en parlak olaylar" % dim[0])
+    # "en parlak 5 olay" / "en yeni 4 olay": siradaki sayi sonuc sayisidir ("ilk N" ile ayni).
+    ranked = re.search(r"\ben\s+(parlak|yeni)\s+(\d+)\b", text)
+    if ranked:
+        if re.search(r"\bilk\s+\d+\b", text):
+            raise ValueError("Sonuç sayısı iki kez verilmiş: '%s'. Yalnızca birini yazın. Örnek: Son 24 saatteki en parlak 5 olay" % ranked[0])
+        text = text[:ranked.start()] + " en %s ilk %s " % (ranked[1], ranked[2]) + text[ranked.end():]
     if "en parlak" in text:
         recognized = True
         q.order = "brightest"

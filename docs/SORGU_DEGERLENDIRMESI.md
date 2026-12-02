@@ -14,9 +14,9 @@ python -m tests.query_eval      # güncel sayıları yazar; bu belgedeki sayıla
 
 | Ölçüt | Sonuç |
 |---|---:|
-| Sorgu sayısı | 257 (159 desteklenen, 98 desteklenmeyen) |
-| Koşul çözümleme ve sonuç kümesi tam eşleşmesi (desteklenen) | 159/159 |
-| Desteklenmeyen sorgunun açıkça reddi | 98/98 |
+| Sorgu sayısı | 262 (162 desteklenen, 100 desteklenmeyen) |
+| Koşul çözümleme ve sonuç kümesi tam eşleşmesi (desteklenen) | 162/162 |
+| Desteklenmeyen sorgunun açıkça reddi | 100/100 |
 | Boş sonuçlu doğru sorgu | 14 |
 | Yerel p50 / p95 (ayrıştırma + SQLite) | ≈0,02 ms / ≈0,05 ms |
 
@@ -30,4 +30,4 @@ Plan hedefleri (≥%90 tam eşleşme, sessiz filtre kaybı yok) karşılandı. B
 
 ## Desteklenen kapsam (özet)
 
-Zaman penceresi (saat, gün, hafta; bir–on yazıyla sayılar), tek tür (supernova, asteroid), tek bant (g, r, i), "en yeni" ve "en parlak" (bant gerektirir), "ilk N", eklerin ve dolgu sözcüklerinin ("olaylar", "adaylar", "göster", "listele" vb.) anlamı değiştirmeyen biçimleri. Ayrıntı ve sınırlar için [tests/query_eval_set.json](../tests/query_eval_set.json) ve `astro_assistant/core.py`.
+Zaman penceresi (saat, gün, hafta; bir–on yazıyla sayılar), tek tür (supernova, asteroid), tek bant (g, r, i), "en yeni" ve "en parlak" (bant gerektirir), "ilk N" (veya sıralama sözcüğünden hemen sonra "en parlak 5"), eklerin ve dolgu sözcüklerinin ("olaylar", "adaylar", "göster", "listele" vb.) anlamı değiştirmeyen biçimleri. Ayrıntı ve sınırlar için [tests/query_eval_set.json](../tests/query_eval_set.json) ve `astro_assistant/core.py`.

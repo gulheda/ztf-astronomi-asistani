@@ -26,6 +26,14 @@ class AssistantTests(unittest.TestCase):
         # Desteklenen birimler ve ay/yil ile baslayan baska sozcukler etkilenmez.
         self.assertEqual(parse_query("son 2 hafta olaylar").hours, 336)
 
+    def test_ranked_count_is_limit(self):
+        q = parse_query("son 24 saatteki r bandındaki en parlak 5 olay")
+        self.assertEqual((q.order, q.limit, q.band), ("brightest", 5, "r"))
+        self.assertEqual(parse_query("en yeni 4 olay").limit, 4)
+        for text in ("en parlak 5 ilk 3 olay", "son 24 saatteki en parlak 5 olay bogus", "son 24 saatteki en parlak olaylar 5"):
+            with self.assertRaises(ValueError):
+                parse_query(text)
+
     def test_word_fraction_duration_has_clear_error(self):
         for text in ("son yarım saatteki olaylar", "son bir buçuk saat olaylar"):
             with self.assertRaises(ValueError) as ctx:
@@ -184,7 +192,7 @@ class AssistantTests(unittest.TestCase):
         cases = {"son 24 saatte supernova asteroid": "Birden fazla tür",
                  "son 24 saatte supernova supernova": "Birden fazla tür",
                  "son 24 saatte g bandinda r bandinda olaylar": "Birden fazla bant",
-                 "en parlak 5 supernova": "Tek başına sayı",
+                 "supernova 5 en parlak": "Tek başına sayı",
                  "son 24 saatteki g ve r bandındaki olaylar": "Birleşik sorgu",
                  "son 24 saatteki g veya r bandındaki olaylar": "Birleşik sorgu"}
         for text, message in cases.items():

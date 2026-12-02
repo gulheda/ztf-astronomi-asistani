@@ -79,7 +79,7 @@
     {"id": "U28", "text": "ilk 5 ilk 3 olay", "reject": "parse", "note": "tekrarlanan sayi filtresi"},
     {"id": "U29", "text": "g bandında r bandında olaylar", "reject": "parse", "note": "tekrarlanan bant filtresi"},
     {"id": "U30", "text": "süpernova asteroid", "reject": "parse", "note": "iki tur birlikte desteklenmiyor"},
-    {"id": "U31", "text": "Son 24 saatteki en parlak 5 olay", "reject": "parse", "note": "ilk olmadan sayi belirsiz"},
+    {"id": "U31", "text": "Son 24 saatteki en parlak 5 olay", "expect": {"order": "brightest", "limit": 5}, "reject": "query", "note": "'en parlak N' artik cozumlenir (S160); bant verilmedigi icin parlaklik siralamasi sorgu asamasinda reddedilir"},
     {"id": "U32", "text": "son 24 saat içinde dışındaki olaylar", "reject": "parse", "note": "yalniz icinde/icindeki desteklenir"},
     {"id": "S46", "text": "son 24 saat, olaylar", "expect": {}, "note": "virgul ayirici"},
     {"id": "S47", "text": "ilk 5, en parlak, r bandındaki olaylar", "expect": {"limit": 5, "order": "brightest", "band": "r"}, "note": "virgul ayirici"},
@@ -185,7 +185,7 @@
     {"id": "U67", "text": "son 24 saatte supernova asteroid", "reject": "parse", "note": "iki tur birlikte desteklenmiyor"},
     {"id": "U68", "text": "son 24 saatte supernova supernova", "reject": "parse", "note": "tekrarlanan tur sessizce birlestirilmez"},
     {"id": "U69", "text": "son 24 saatte g bandinda r bandinda olaylar", "reject": "parse", "note": "iki bant birlikte desteklenmiyor"},
-    {"id": "U70", "text": "en parlak 5 supernova", "reject": "parse", "note": "'ilk' olmadan tek basina sayi desteklenmiyor"},
+    {"id": "U70", "text": "en parlak 5 supernova", "expect": {"order": "brightest", "limit": 5, "kind": "supernova"}, "reject": "query", "note": "'en parlak N' artik cozumlenir; bant verilmedigi icin sorgu asamasinda reddedilir"},
     {"id": "S113", "text": "son 24 saatteki supernovalara bak", "expect": {"hours": 24, "kind": "supernova"}, "note": "yonelme hali + bak"},
     {"id": "S114", "text": "son 3 gunde asteroide bak", "expect": {"hours": 72, "kind": "asteroid"}, "note": "tekil yonelme hali"},
     {"id": "S115", "text": "son 12 saatte g bandinda supernovaya bak", "expect": {"hours": 12, "band": "g", "kind": "supernova"}, "note": "yonelme hali + bant"},
@@ -258,6 +258,11 @@
     {"id": "S157", "text": "son 12 saatte saptanan g bandındaki olaylar", "expect": {"hours": 12, "band": "g"}, "note": "'saptanan' dolgu + bant"},
     {"id": "S158", "text": "son 3 günde görülen asteroidler", "expect": {"hours": 72, "kind": "asteroid"}, "note": "'gorulen' dolgu"},
     {"id": "S159", "text": "son 6 saatte algılanan adayları listele", "expect": {"hours": 6}, "note": "'algilanan' dolgu"},
-    {"id": "U98", "text": "son 24 saatte yakalanan olaylar bogus", "reject": "parse", "note": "sifat-fiil tanindiktan sonra bilinmeyen sozcuk reddedilmeli"}
+    {"id": "U98", "text": "son 24 saatte yakalanan olaylar bogus", "reject": "parse", "note": "sifat-fiil tanindiktan sonra bilinmeyen sozcuk reddedilmeli"},
+    {"id": "S160", "text": "son 24 saatteki r bandındaki en parlak 5 olay", "expect": {"hours": 24, "order": "brightest", "limit": 5, "band": "r"}, "note": "'en parlak N' dogrudan sonuc sayisi"},
+    {"id": "S161", "text": "son 3 gündeki g bandındaki en parlak 2 supernova", "expect": {"hours": 72, "order": "brightest", "limit": 2, "band": "g", "kind": "supernova"}, "note": "'en parlak N' + bant + tur"},
+    {"id": "S162", "text": "en yeni 4 olay", "expect": {"limit": 4}, "note": "'en yeni N' sonuc sayisi"},
+    {"id": "U99", "text": "son 24 saatteki en parlak 5 ilk 3 olay", "reject": "parse", "note": "iki ayri sonuc sayisi celiskili; reddedilmeli"},
+    {"id": "U100", "text": "son 24 saatteki en parlak 5 olay bogus", "reject": "parse", "note": "'en parlak N' tanindiktan sonra bilinmeyen sozcuk reddedilmeli"}
   ]
 }

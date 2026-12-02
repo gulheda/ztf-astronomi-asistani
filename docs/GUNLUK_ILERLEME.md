@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-02
+Çözümleyici "en parlak 5 olay" ve "en yeni 4 olay" gibi sıralama sözcüğünden hemen sonra gelen sayıyı sonuç sayısı (`ilk N`) sayıyor; "en parlak 5 ilk 3" gibi çelişkili çift sayı ve sonrasındaki bilinmeyen sözcük reddediliyor (birim testi eklendi). Değerlendirme seti 257'den 262 sorguya çıkarıldı (S160-S162, U99, U100; beklenen davranış önce elle yazıldı); U31 ve U70 eski "sayı belirsiz" beklentisi bilinçli olarak sorgu aşaması reddine çevrildi (bant yok). README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-01
 Çözümleyici "yakalanan / saptanan / görülen / algılanan" sıfat-fiillerini dolgu sayıyor ("son 24 saatte yakalanan supernovaları göster"; "bogus" gibi bilinmeyen sözcük reddedilmeye devam ediyor, birim testi eklendi). Değerlendirme seti 252'den 257 sorguya çıkarıldı (S156-S159, U98; beklenen davranış önce elle yazıldı, dört sorgu önceki gramerde reddediliyordu); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 
