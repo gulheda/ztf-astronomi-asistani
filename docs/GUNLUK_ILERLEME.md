@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-03
+Çözümleyici yönelme halli "adaylarına/olaylarına/uyarılarına bak" ve "gözlemlenen" sıfat-fiilini dolgu sayıyor ("son 3 günde supernova adaylarına bak"; "bogus" gibi bilinmeyen sözcük ve yalın "adaylarına" reddedilmeye devam ediyor, birim testi eklendi). Değerlendirme seti 262'den 267 sorguya çıkarıldı (S163-S165, U101, U102; beklenen davranış önce elle yazıldı, üç sorgu önceki gramerde reddediliyordu); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-02
 Çözümleyici "en parlak 5 olay" ve "en yeni 4 olay" gibi sıralama sözcüğünden hemen sonra gelen sayıyı sonuç sayısı (`ilk N`) sayıyor; "en parlak 5 ilk 3" gibi çelişkili çift sayı ve sonrasındaki bilinmeyen sözcük reddediliyor (birim testi eklendi). Değerlendirme seti 257'den 262 sorguya çıkarıldı (S160-S162, U99, U100; beklenen davranış önce elle yazıldı); U31 ve U70 eski "sayı belirsiz" beklentisi bilinçli olarak sorgu aşaması reddine çevrildi (bant yok). README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 

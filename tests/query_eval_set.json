@@ -263,6 +263,11 @@
     {"id": "S161", "text": "son 3 gündeki g bandındaki en parlak 2 supernova", "expect": {"hours": 72, "order": "brightest", "limit": 2, "band": "g", "kind": "supernova"}, "note": "'en parlak N' + bant + tur"},
     {"id": "S162", "text": "en yeni 4 olay", "expect": {"limit": 4}, "note": "'en yeni N' sonuc sayisi"},
     {"id": "U99", "text": "son 24 saatteki en parlak 5 ilk 3 olay", "reject": "parse", "note": "iki ayri sonuc sayisi celiskili; reddedilmeli"},
-    {"id": "U100", "text": "son 24 saatteki en parlak 5 olay bogus", "reject": "parse", "note": "'en parlak N' tanindiktan sonra bilinmeyen sozcuk reddedilmeli"}
+    {"id": "U100", "text": "son 24 saatteki en parlak 5 olay bogus", "reject": "parse", "note": "'en parlak N' tanindiktan sonra bilinmeyen sozcuk reddedilmeli"},
+    {"id": "S163", "text": "son 3 günde supernova adaylarına bak", "expect": {"hours": 72, "kind": "supernova"}, "note": "yonelme halli 'adaylarina' dolgu"},
+    {"id": "S164", "text": "son 12 saatteki olaylarına bak", "expect": {"hours": 12}, "note": "yonelme halli 'olaylarina' dolgu"},
+    {"id": "S165", "text": "son 24 saatte gözlemlenen asteroidler", "expect": {"hours": 24, "kind": "asteroid"}, "note": "'gozlemlenen' sifat-fiili dolgu"},
+    {"id": "U101", "text": "son 24 saatte gözlemlenen olaylar bogus", "reject": "parse", "note": "sifat-fiil tanindiktan sonra bilinmeyen sozcuk reddedilmeli"},
+    {"id": "U102", "text": "son 24 saatteki adaylarına bogus bak", "reject": "parse", "note": "yonelme halli dolgudan sonra bilinmeyen sozcuk reddedilmeli"}
   ]
 }
