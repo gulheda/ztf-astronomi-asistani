@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-04
+Çözümleyici "raporlanan / eklenen / yayınlanan" sıfat-fiillerini ve "görüntüleyebilir miyim / görebilir miyiz" yeterlilik kalıplarını dolgu sayıyor ("bogus" gibi bilinmeyen sözcük ve yalın "raporlanan" reddedilmeye devam ediyor, birim testi eklendi). Değerlendirme seti 267'den 273 sorguya çıkarıldı (S166-S170, U103; beklenen davranış önce elle yazıldı, beş sorgu önceki gramerde reddediliyordu); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-03
 Çözümleyici yönelme halli "adaylarına/olaylarına/uyarılarına bak" ve "gözlemlenen" sıfat-fiilini dolgu sayıyor ("son 3 günde supernova adaylarına bak"; "bogus" gibi bilinmeyen sözcük ve yalın "adaylarına" reddedilmeye devam ediyor, birim testi eklendi). Değerlendirme seti 262'den 267 sorguya çıkarıldı (S163-S165, U101, U102; beklenen davranış önce elle yazıldı, üç sorgu önceki gramerde reddediliyordu); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 

@@ -268,6 +268,12 @@
     {"id": "S164", "text": "son 12 saatteki olaylarına bak", "expect": {"hours": 12}, "note": "yonelme halli 'olaylarina' dolgu"},
     {"id": "S165", "text": "son 24 saatte gözlemlenen asteroidler", "expect": {"hours": 24, "kind": "asteroid"}, "note": "'gozlemlenen' sifat-fiili dolgu"},
     {"id": "U101", "text": "son 24 saatte gözlemlenen olaylar bogus", "reject": "parse", "note": "sifat-fiil tanindiktan sonra bilinmeyen sozcuk reddedilmeli"},
-    {"id": "U102", "text": "son 24 saatteki adaylarına bogus bak", "reject": "parse", "note": "yonelme halli dolgudan sonra bilinmeyen sozcuk reddedilmeli"}
+    {"id": "U102", "text": "son 24 saatteki adaylarına bogus bak", "reject": "parse", "note": "yonelme halli dolgudan sonra bilinmeyen sozcuk reddedilmeli"},
+    {"id": "S166", "text": "son 24 saatte raporlanan supernovalar", "expect": {"hours": 24, "kind": "supernova"}, "note": "'raporlanan' sifat-fiili dolgu"},
+    {"id": "S167", "text": "son 2 günde eklenen asteroidler", "expect": {"hours": 48, "kind": "asteroid"}, "note": "'eklenen' sifat-fiili dolgu"},
+    {"id": "S168", "text": "son 12 saatte yayınlanan g bandındaki olaylar", "expect": {"hours": 12, "band": "g"}, "note": "'yayinlanan' sifat-fiili dolgu"},
+    {"id": "S169", "text": "son 24 saatteki supernovaları görüntüleyebilir miyim", "expect": {"hours": 24, "kind": "supernova"}, "note": "yeterlilik kalibi 'goruntuleyebilir'"},
+    {"id": "S170", "text": "son 3 gündeki asteroidleri görebilir miyiz", "expect": {"hours": 72, "kind": "asteroid"}, "note": "yeterlilik kalibi 'miyiz'"},
+    {"id": "U103", "text": "son 24 saatte raporlanan olaylar bogus", "reject": "parse", "note": "sifat-fiil tanindiktan sonra bilinmeyen sozcuk reddedilmeli"}
   ]
 }

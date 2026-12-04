@@ -107,7 +107,7 @@ def parse_query(text):
                "uyari", "uyarilar", "uyarilari", "uyarilarini", "uyarilarin", "alert", "alertler", "alertleri", "alertlerini", "listesi", "gozlenen", "gelen", "gozlenmis", "gelmis", "olan", "neler", "nelerdir", "nedir", "olanlar", "gelenler", "gozlenenler",
                "yeni", "goster", "listele", "goruntule", "getir", "ver", "bul", "bak", "tespit", "edilen", "bulunan", "kaydedilen", "olusan", "nelerdi", "listesini", "bana", "lutfen", "icin", "ait", "tane", "tanesi", "tanesini", "adet", "tum", "butun",
                "listeler", "listelersin", "listeleyin", "gosterir", "gosterirsin", "getirir", "verir", "misin", "misiniz",
-               "gosterebilir", "listeleyebilir", "getirebilir", "verebilir", "gorebilir", "miyim",
+               "gosterebilir", "listeleyebilir", "getirebilir", "verebilir", "gorebilir", "miyim", "miyiz", "goruntuleyebilir", "raporlanan", "eklenen", "yayinlanan",
                "yakalanan", "saptanan", "gorulen", "algilanan",
                "adaylarina", "olaylarina", "uyarilarina", "alertlerine", "gozlemlenen", "gozlemlenmis"}
     if len(tokens) > 1 and any(t.rstrip(".?!,") in ("ve", "veya") for t in tokens):
@@ -125,7 +125,7 @@ def parse_query(text):
         elif token.isdigit():
             raise ValueError("Tek başına sayı desteklenmez: '%s'. Sonuç sayısı için 'ilk N' yazın. Örnek: Son 24 saatteki ilk 5 olay" % token)
         elif token in fillers:
-            recognized = recognized or token not in ("lutfen", "goruntule", "ver", "bul", "bak", "bana", "icin", "ait", "listeler", "listelersin", "listeleyin", "gosterir", "gosterirsin", "getirir", "verir", "misin", "misiniz", "gosterebilir", "listeleyebilir", "getirebilir", "verebilir", "gorebilir", "miyim", "yakalanan", "saptanan", "gorulen", "algilanan", "gozlemlenen", "gozlemlenmis", "adaylarina", "olaylarina", "uyarilarina", "alertlerine", "tane", "tanesi", "tanesini", "adet", "tum", "butun", "gozlenen", "gelen", "gozlenmis", "gelmis", "listesi", "olan", "neler", "nelerdir", "nedir", "olanlar", "gelenler", "gozlenenler")
+            recognized = recognized or token not in ("lutfen", "goruntule", "ver", "bul", "bak", "bana", "icin", "ait", "listeler", "listelersin", "listeleyin", "gosterir", "gosterirsin", "getirir", "verir", "misin", "misiniz", "gosterebilir", "listeleyebilir", "getirebilir", "verebilir", "gorebilir", "miyim", "miyiz", "goruntuleyebilir", "raporlanan", "eklenen", "yayinlanan", "yakalanan", "saptanan", "gorulen", "algilanan", "gozlemlenen", "gozlemlenmis", "adaylarina", "olaylarina", "uyarilarina", "alertlerine", "tane", "tanesi", "tanesini", "adet", "tum", "butun", "gozlenen", "gelen", "gozlenmis", "gelmis", "listesi", "olan", "neler", "nelerdir", "nedir", "olanlar", "gelenler", "gozlenenler")
         elif token in ("olmayan", "olmayanlar", "degil", "haric", "disinda", "gozlenmemis", "gozlenmeyen", "gozlenmeyenler"):
             raise ValueError("Olumsuzlama veya hariç tutma desteklenmez: '%s'. Yalnızca istenen tür ve bandı yazın. Örnek: Son 24 saatteki supernovalar" % token)
         elif token in ("parlak", "parlaklar"):
