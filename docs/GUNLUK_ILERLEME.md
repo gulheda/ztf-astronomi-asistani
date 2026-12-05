@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-05
+Çözümleyici "kaydedilmiş / tespit edilmiş / bulunmuş / yakalanmış" gibi "-mış" sıfat-fiillerini dolgu sayıyor ("bogus" gibi bilinmeyen sözcük ve yalın "kaydedilmiş" reddedilmeye devam ediyor, birim testi eklendi). Değerlendirme seti 273'ten 278 sorguya çıkarıldı (S171-S174, U104; beklenen davranış önce elle yazıldı, dört sorgu önceki gramerde reddediliyordu); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-04
 Çözümleyici "raporlanan / eklenen / yayınlanan" sıfat-fiillerini ve "görüntüleyebilir miyim / görebilir miyiz" yeterlilik kalıplarını dolgu sayıyor ("bogus" gibi bilinmeyen sözcük ve yalın "raporlanan" reddedilmeye devam ediyor, birim testi eklendi). Değerlendirme seti 267'den 273 sorguya çıkarıldı (S166-S170, U103; beklenen davranış önce elle yazıldı, beş sorgu önceki gramerde reddediliyordu); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 

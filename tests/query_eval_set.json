@@ -274,6 +274,11 @@
     {"id": "S168", "text": "son 12 saatte yayınlanan g bandındaki olaylar", "expect": {"hours": 12, "band": "g"}, "note": "'yayinlanan' sifat-fiili dolgu"},
     {"id": "S169", "text": "son 24 saatteki supernovaları görüntüleyebilir miyim", "expect": {"hours": 24, "kind": "supernova"}, "note": "yeterlilik kalibi 'goruntuleyebilir'"},
     {"id": "S170", "text": "son 3 gündeki asteroidleri görebilir miyiz", "expect": {"hours": 72, "kind": "asteroid"}, "note": "yeterlilik kalibi 'miyiz'"},
-    {"id": "U103", "text": "son 24 saatte raporlanan olaylar bogus", "reject": "parse", "note": "sifat-fiil tanindiktan sonra bilinmeyen sozcuk reddedilmeli"}
+    {"id": "U103", "text": "son 24 saatte raporlanan olaylar bogus", "reject": "parse", "note": "sifat-fiil tanindiktan sonra bilinmeyen sozcuk reddedilmeli"},
+    {"id": "S171", "text": "son 24 saatte kaydedilmiş olaylar", "expect": {"hours": 24}, "note": "'-mis' sifat-fiili dolgu: 'kaydedilmis'"},
+    {"id": "S172", "text": "son 3 günde tespit edilmiş supernovaları göster", "expect": {"hours": 72, "kind": "supernova"}, "note": "'edilmis' dolgu"},
+    {"id": "S173", "text": "son 48 saatte bulunmuş asteroitler", "expect": {"hours": 48, "kind": "asteroid"}, "note": "'bulunmus' dolgu"},
+    {"id": "S174", "text": "son 1 haftada yakalanmış r bandındaki olaylar", "expect": {"hours": 168, "band": "r"}, "note": "'yakalanmis' dolgu"},
+    {"id": "U104", "text": "son 24 saatte kaydedilmiş olaylar bogus", "reject": "parse", "note": "dolgu tanindiktan sonra bilinmeyen sozcuk reddedilmeli"}
   ]
 }

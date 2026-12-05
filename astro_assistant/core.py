@@ -110,6 +110,9 @@ def parse_query(text):
                "gosterebilir", "listeleyebilir", "getirebilir", "verebilir", "gorebilir", "miyim", "miyiz", "goruntuleyebilir", "raporlanan", "eklenen", "yayinlanan",
                "yakalanan", "saptanan", "gorulen", "algilanan",
                "adaylarina", "olaylarina", "uyarilarina", "alertlerine", "gozlemlenen", "gozlemlenmis"}
+    # "-mis" sifat-fiilleri anlami degistirmez; tek basina sorgu tanima saymaz.
+    participles = {"kaydedilmis", "edilmis", "bulunmus", "yakalanmis", "saptanmis", "gorulmus",
+                   "algilanmis", "raporlanmis", "eklenmis", "yayinlanmis", "olusmus"}
     if len(tokens) > 1 and any(t.rstrip(".?!,") in ("ve", "veya") for t in tokens):
         # "g ve r bandindaki": tek harfli bant sozcugunden once birlesik sorgu hatasi ver.
         conj = next(t.rstrip(".?!,") for t in tokens if t.rstrip(".?!,") in ("ve", "veya"))
@@ -124,6 +127,8 @@ def parse_query(text):
             recognized = True
         elif token.isdigit():
             raise ValueError("Tek başına sayı desteklenmez: '%s'. Sonuç sayısı için 'ilk N' yazın. Örnek: Son 24 saatteki ilk 5 olay" % token)
+        elif token in participles:
+            pass
         elif token in fillers:
             recognized = recognized or token not in ("lutfen", "goruntule", "ver", "bul", "bak", "bana", "icin", "ait", "listeler", "listelersin", "listeleyin", "gosterir", "gosterirsin", "getirir", "verir", "misin", "misiniz", "gosterebilir", "listeleyebilir", "getirebilir", "verebilir", "gorebilir", "miyim", "miyiz", "goruntuleyebilir", "raporlanan", "eklenen", "yayinlanan", "yakalanan", "saptanan", "gorulen", "algilanan", "gozlemlenen", "gozlemlenmis", "adaylarina", "olaylarina", "uyarilarina", "alertlerine", "tane", "tanesi", "tanesini", "adet", "tum", "butun", "gozlenen", "gelen", "gozlenmis", "gelmis", "listesi", "olan", "neler", "nelerdir", "nedir", "olanlar", "gelenler", "gozlenenler")
         elif token in ("olmayan", "olmayanlar", "degil", "haric", "disinda", "gozlenmemis", "gozlenmeyen", "gozlenmeyenler"):
