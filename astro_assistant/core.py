@@ -109,7 +109,11 @@ def parse_query(text):
                "listeler", "listelersin", "listeleyin", "gosterir", "gosterirsin", "getirir", "verir", "misin", "misiniz",
                "gosterebilir", "listeleyebilir", "getirebilir", "verebilir", "gorebilir", "miyim", "miyiz", "goruntuleyebilir", "raporlanan", "eklenen", "yayinlanan",
                "yakalanan", "saptanan", "gorulen", "algilanan",
-               "adaylarina", "olaylarina", "uyarilarina", "alertlerine", "gozlemlenen", "gozlemlenmis"}
+               "adaylarina", "olaylarina", "uyarilarina", "alertlerine", "gozlemlenen", "gozlemlenmis",
+               "gosterin", "getirin", "verin", "gor", "olaylara", "adaylara", "uyarilara", "alertlere"}
+    # Tek basina sorgu tanima saymayan dolgu sozcukleri (fiiller, nezaket, yonelme halleri).
+    weak_fillers = {"lutfen", "goruntule", "ver", "bul", "bak", "bana", "icin", "ait", "listeler", "listelersin", "listeleyin", "gosterir", "gosterirsin", "getirir", "verir", "misin", "misiniz", "gosterebilir", "listeleyebilir", "getirebilir", "verebilir", "gorebilir", "miyim", "miyiz", "goruntuleyebilir", "raporlanan", "eklenen", "yayinlanan", "yakalanan", "saptanan", "gorulen", "algilanan", "gozlemlenen", "gozlemlenmis", "adaylarina", "olaylarina", "uyarilarina", "alertlerine", "tane", "tanesi", "tanesini", "adet", "tum", "butun", "gozlenen", "gelen", "gozlenmis", "gelmis", "listesi", "olan", "neler", "nelerdir", "nedir", "olanlar", "gelenler", "gozlenenler",
+                    "gosterin", "getirin", "verin", "gor", "olaylara", "adaylara", "uyarilara", "alertlere"}
     # "-mis" sifat-fiilleri anlami degistirmez; tek basina sorgu tanima saymaz.
     participles = {"kaydedilmis", "edilmis", "bulunmus", "yakalanmis", "saptanmis", "gorulmus",
                    "algilanmis", "raporlanmis", "eklenmis", "yayinlanmis", "olusmus"}
@@ -130,7 +134,7 @@ def parse_query(text):
         elif token in participles:
             pass
         elif token in fillers:
-            recognized = recognized or token not in ("lutfen", "goruntule", "ver", "bul", "bak", "bana", "icin", "ait", "listeler", "listelersin", "listeleyin", "gosterir", "gosterirsin", "getirir", "verir", "misin", "misiniz", "gosterebilir", "listeleyebilir", "getirebilir", "verebilir", "gorebilir", "miyim", "miyiz", "goruntuleyebilir", "raporlanan", "eklenen", "yayinlanan", "yakalanan", "saptanan", "gorulen", "algilanan", "gozlemlenen", "gozlemlenmis", "adaylarina", "olaylarina", "uyarilarina", "alertlerine", "tane", "tanesi", "tanesini", "adet", "tum", "butun", "gozlenen", "gelen", "gozlenmis", "gelmis", "listesi", "olan", "neler", "nelerdir", "nedir", "olanlar", "gelenler", "gozlenenler")
+            recognized = recognized or token not in weak_fillers
         elif token in ("olmayan", "olmayanlar", "degil", "haric", "disinda", "gozlenmemis", "gozlenmeyen", "gozlenmeyenler"):
             raise ValueError("Olumsuzlama veya hariç tutma desteklenmez: '%s'. Yalnızca istenen tür ve bandı yazın. Örnek: Son 24 saatteki supernovalar" % token)
         elif token in ("parlak", "parlaklar"):

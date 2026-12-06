@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-06
+Çözümleyici "gösterin / getirin / verin / gör" emir kiplerini ve "olaylara / adaylara / uyarılara bak" yönelme hallerini dolgu sayıyor ("bogus" gibi bilinmeyen sözcük ve yalın "adaylara" reddedilmeye devam ediyor, birim testi eklendi); dolgu-tanıma listesi tekrar yerine tek bir adlandırılmış kümeye (`weak_fillers`) indirildi. Değerlendirme seti 278'den 286 sorguya çıkarıldı (S175-S180, U105, U106; beklenen davranış önce elle yazıldı, altı sorgu önceki gramerde reddediliyordu); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-05
 Çözümleyici "kaydedilmiş / tespit edilmiş / bulunmuş / yakalanmış" gibi "-mış" sıfat-fiillerini dolgu sayıyor ("bogus" gibi bilinmeyen sözcük ve yalın "kaydedilmiş" reddedilmeye devam ediyor, birim testi eklendi). Değerlendirme seti 273'ten 278 sorguya çıkarıldı (S171-S174, U104; beklenen davranış önce elle yazıldı, dört sorgu önceki gramerde reddediliyordu); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 

@@ -135,6 +135,18 @@ class AssistantTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             parse_query("kaydedilmis")
 
+    def test_polite_imperative_and_dative_fillers(self):
+        self.assertEqual(parse_query("son 24 saatteki olaylari gosterin").hours, 24)
+        self.assertEqual(parse_query("son 3 gunde supernova adaylarini getirin").kind, "supernova")
+        self.assertEqual(parse_query("son 1 haftadaki r bandindaki olaylari verin").band, "r")
+        self.assertEqual(parse_query("son 48 saatteki asteroid olaylarina bak").kind, "asteroid")
+        self.assertEqual(parse_query("son 24 saatteki adaylara bak").hours, 24)
+        self.assertEqual(parse_query("son 24 saatteki olaylari gor").hours, 24)
+        with self.assertRaises(ValueError):
+            parse_query("adaylara")
+        with self.assertRaises(ValueError):
+            parse_query("son 24 saatteki olaylari gosterin bogus")
+
     def test_ability_question_fillers(self):
         self.assertEqual(parse_query("son 24 saatteki supernovalari gosterebilir misin").kind, "supernova")
         self.assertEqual(parse_query("son 3 gundeki asteroidleri gorebilir miyim").hours, 72)

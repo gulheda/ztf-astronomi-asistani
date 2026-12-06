@@ -14,7 +14,7 @@ python -m tests.query_eval      # güncel sayıları yazar; bu belgedeki sayıla
 
 | Ölçüt | Sonuç |
 |---|---:|
-| Sorgu sayısı | 278 (174 desteklenen, 104 desteklenmeyen) |
+| Sorgu sayısı | 286 (180 desteklenen, 106 desteklenmeyen) |
 | Koşul çözümleme ve sonuç kümesi tam eşleşmesi (desteklenen) | 174/174 |
 | Desteklenmeyen sorgunun açıkça reddi | 104/104 |
 | Boş sonuçlu doğru sorgu | 15 |
