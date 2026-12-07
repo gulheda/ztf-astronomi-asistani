@@ -287,6 +287,12 @@
     {"id": "S179", "text": "son 24 saatteki adaylara bak", "expect": {}, "note": "'adaylara' yonelme hali dolgu"},
     {"id": "S180", "text": "son 24 saatteki olayları gör", "expect": {}, "note": "'gor' emir kipi dolgu"},
     {"id": "U105", "text": "adaylara", "reject": "parse", "note": "yalin yonelme hali sorgu tanima sayilmaz"},
-    {"id": "U106", "text": "son 24 saatteki olayları gösterin bogus", "reject": "parse", "note": "dolgu sonrasi bilinmeyen sozcuk reddedilmeli"}
+    {"id": "U106", "text": "son 24 saatteki olayları gösterin bogus", "reject": "parse", "note": "dolgu sonrasi bilinmeyen sozcuk reddedilmeli"},
+    {"id": "S181", "text": "son 24 saatteki olayları görüntüleyin", "expect": {}, "note": "'goruntuleyin' nazik emir dolgu"},
+    {"id": "S182", "text": "son 24 saatteki supernovaları listeleyiniz", "expect": {"kind": "supernova"}, "note": "'listeleyiniz' nazik emir dolgu"},
+    {"id": "S183", "text": "son 3 günde r bandındaki olayları gösteriniz", "expect": {"hours": 72, "band": "r"}, "note": "'gosteriniz' nazik emir dolgu"},
+    {"id": "S184", "text": "son 24 saatteki asteroidleri bulur musun", "expect": {"kind": "asteroid"}, "note": "'bulur musun' nazik soru kalibi"},
+    {"id": "S185", "text": "son 48 saatteki olayları getiriniz", "expect": {"hours": 48}, "note": "'getiriniz' nazik emir dolgu"},
+    {"id": "U107", "text": "son 24 saatteki olayları listeleyiniz bogus", "reject": "parse", "note": "dolgu sonrasi bilinmeyen sozcuk reddedilmeli"}
   ]
 }

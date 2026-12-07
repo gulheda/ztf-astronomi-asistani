@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-07
+Çözümleyici "görüntüleyin / listeleyiniz / gösteriniz / getiriniz / veriniz" nazik emir kiplerini ve "bulur musun(uz)" kalıbını dolgu sayıyor ("bogus" gibi bilinmeyen sözcük ve yalın "bulur musun" reddedilmeye devam ediyor, birim testi eklendi). Değerlendirme seti 286'dan 292 sorguya çıkarıldı (S181-S185, U107; beklenen davranış önce elle yazıldı, beş sorgu önceki gramerde reddediliyordu); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-06
 Çözümleyici "gösterin / getirin / verin / gör" emir kiplerini ve "olaylara / adaylara / uyarılara bak" yönelme hallerini dolgu sayıyor ("bogus" gibi bilinmeyen sözcük ve yalın "adaylara" reddedilmeye devam ediyor, birim testi eklendi); dolgu-tanıma listesi tekrar yerine tek bir adlandırılmış kümeye (`weak_fillers`) indirildi. Değerlendirme seti 278'den 286 sorguya çıkarıldı (S175-S180, U105, U106; beklenen davranış önce elle yazıldı, altı sorgu önceki gramerde reddediliyordu); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 
