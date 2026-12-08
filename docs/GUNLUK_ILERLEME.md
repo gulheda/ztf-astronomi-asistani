@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-08
+Çözümleyici "ortaya çıkan / ortaya çıkmış" sıfat-fiillerini dolgu sayıyor ("son 24 saatte ortaya çıkan olayları göster"; "bogus" gibi bilinmeyen sözcük ve yalın "ortaya çıkan" reddedilmeye devam ediyor, birim testi eklendi). Değerlendirme seti 292'den 297 sorguya çıkarıldı (S186-S188, U108, U109; beklenen davranış önce elle yazıldı, üç sorgu önceki gramerde reddediliyordu); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-07
 Çözümleyici "görüntüleyin / listeleyiniz / gösteriniz / getiriniz / veriniz" nazik emir kiplerini ve "bulur musun(uz)" kalıbını dolgu sayıyor ("bogus" gibi bilinmeyen sözcük ve yalın "bulur musun" reddedilmeye devam ediyor, birim testi eklendi). Değerlendirme seti 286'dan 292 sorguya çıkarıldı (S181-S185, U107; beklenen davranış önce elle yazıldı, beş sorgu önceki gramerde reddediliyordu); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 
