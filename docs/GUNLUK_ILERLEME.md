@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-09
+Çelişkili çift ifadeler artık açık hata veriyor: "son 2 gün son 3 gün" için "Zaman aralığı iki kez verilmiş", "en parlak ... en yeni" için "Sıralama iki kez verilmiş" (önceden yanıltıcı "Desteklenmeyen ifade: son/en" deniyordu; birim testi eklendi, tek zaman/tek sıralı sorgular etkilenmedi). Değerlendirme seti 297'den 299 sorguya çıkarıldı (U110, U111; ikisi de reddedilen); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-08
 Çözümleyici "ortaya çıkan / ortaya çıkmış" sıfat-fiillerini dolgu sayıyor ("son 24 saatte ortaya çıkan olayları göster"; "bogus" gibi bilinmeyen sözcük ve yalın "ortaya çıkan" reddedilmeye devam ediyor, birim testi eklendi). Değerlendirme seti 292'den 297 sorguya çıkarıldı (S186-S188, U108, U109; beklenen davranış önce elle yazıldı, üç sorgu önceki gramerde reddediliyordu); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 

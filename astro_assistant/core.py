@@ -54,6 +54,9 @@ def parse_query(text):
         recognized = True
         q.hours = int(match[1] or 1) * {"saat": 1, "gun": 24, "hafta": 168}[match[2]]
         text = text[:match.start()] + " " + text[match.end():]
+        again = re.search(r"\bson\s+(?:\d+\s+)?(?:saat|gun|hafta)\w*", text)
+        if again:
+            raise ValueError("Zaman aralığı iki kez verilmiş: '%s'. Yalnızca birini yazın. Örnek: Son 24 saatteki olaylar" % again[0])
     unit = re.search(r"\bson\s+\d+\s+(dakika|saniye|ay|yil|sene)\w*", text)
     if unit and not match:
         raise ValueError("Desteklenmeyen zaman birimi: %s. Saat, gün veya hafta kullanın. Örnek: Son 24 saatteki olaylar" % unit[1])
@@ -72,9 +75,13 @@ def parse_query(text):
         recognized = True
         q.order = "brightest"
         text = text.replace("en parlak", " ", 1)
+        if re.search(r"\ben\s+(?:yeni|parlak)\b", text):
+            raise ValueError("Sıralama iki kez verilmiş. Yalnızca 'en parlak' veya 'en yeni' yazın. Örnek: Son 24 saatteki en parlak olaylar")
     elif "en yeni" in text:
         recognized = True
         text = text.replace("en yeni", " ", 1)
+        if re.search(r"\ben\s+yeni\b", text):
+            raise ValueError("Sıralama iki kez verilmiş. Yalnızca 'en parlak' veya 'en yeni' yazın. Örnek: Son 24 saatteki en parlak olaylar")
     elif re.search(r"\ben\s+son\b", text):
         # "en son olaylar": zaman araligi degil, varsayilan yeni-once siralama.
         recognized = True

@@ -298,6 +298,8 @@
     {"id": "S187", "text": "son 3 günde ortaya çıkan supernovalar", "expect": {"hours": 72, "kind": "supernova"}, "note": "'ortaya cikan' dolgu, tur korunur"},
     {"id": "S188", "text": "son 48 saatte ortaya çıkmış r bandındaki olaylar", "expect": {"hours": 48, "band": "r"}, "note": "'ortaya cikmis' dolgu"},
     {"id": "U108", "text": "son 24 saatte ortaya çıkan olayları bogus", "reject": "parse", "note": "dolgu sonrasi bilinmeyen sozcuk reddedilmeli"},
-    {"id": "U109", "text": "ortaya çıkan", "reject": "parse", "note": "yalniz dolgu sorgu degildir"}
+    {"id": "U109", "text": "ortaya çıkan", "reject": "parse", "note": "yalniz dolgu sorgu degildir"},
+    {"id": "U110", "text": "son 2 gün son 3 gün olaylar", "reject": "parse", "note": "cift zaman araligi acik hata ile reddedilmeli"},
+    {"id": "U111", "text": "son 24 saatteki en parlak en yeni g bandı olaylar", "reject": "parse", "note": "cift siralama acik hata ile reddedilmeli"}
   ]
 }

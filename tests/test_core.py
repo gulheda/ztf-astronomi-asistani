@@ -17,6 +17,19 @@ class AssistantTests(unittest.TestCase):
     def run_query(self, text, **kwargs):
         return query_alerts(self.db, parse_query(text), self.now, **kwargs)
 
+    def test_duplicate_time_window_or_order_gets_specific_error(self):
+        cases = (("son 2 gün son 3 gün olaylar", "Zaman aralığı iki kez verilmiş"),
+                 ("son 24 saat son 1 hafta", "Zaman aralığı iki kez verilmiş"),
+                 ("son 24 saatteki en parlak en yeni olaylar", "Sıralama iki kez verilmiş"),
+                 ("en yeni en parlak g bandı", "Sıralama iki kez verilmiş"))
+        for text, message in cases:
+            with self.assertRaises(ValueError) as ctx:
+                parse_query(text)
+            self.assertIn(message, str(ctx.exception), text)
+        # Tek sirali/tek zamanli sorgular etkilenmez.
+        self.assertEqual(parse_query("en son olaylar").hours, 24)
+        self.assertEqual(parse_query("son 2 gündeki en yeni olaylar").hours, 48)
+
     def test_unsupported_time_unit_error_names_the_unit(self):
         for text, unit in (("son 5 dakikadaki olaylar", "dakika"), ("son 2 ay olaylar", "ay"),
                            ("son 1 yıl", "yil"), ("son 30 saniye olaylar", "saniye")):
