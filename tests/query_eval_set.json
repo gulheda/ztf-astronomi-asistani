@@ -300,6 +300,10 @@
     {"id": "U108", "text": "son 24 saatte ortaya çıkan olayları bogus", "reject": "parse", "note": "dolgu sonrasi bilinmeyen sozcuk reddedilmeli"},
     {"id": "U109", "text": "ortaya çıkan", "reject": "parse", "note": "yalniz dolgu sorgu degildir"},
     {"id": "U110", "text": "son 2 gün son 3 gün olaylar", "reject": "parse", "note": "cift zaman araligi acik hata ile reddedilmeli"},
-    {"id": "U111", "text": "son 24 saatteki en parlak en yeni g bandı olaylar", "reject": "parse", "note": "cift siralama acik hata ile reddedilmeli"}
+    {"id": "U111", "text": "son 24 saatteki en parlak en yeni g bandı olaylar", "reject": "parse", "note": "cift siralama acik hata ile reddedilmeli"},
+    {"id": "U112", "text": "bu hafta olaylar", "reject": "parse", "note": "bu hafta takvim donemi acik hata ile reddedilmeli"},
+    {"id": "U113", "text": "geçen hafta supernovalar", "reject": "parse", "note": "gecen hafta takvim donemi acik hata ile reddedilmeli"},
+    {"id": "U114", "text": "şimdi adaylar", "reject": "parse", "note": "simdi belirsiz zaman acik hata ile reddedilmeli"},
+    {"id": "U115", "text": "bu akşam r bandı olaylar", "reject": "parse", "note": "bu aksam takvim donemi acik hata ile reddedilmeli"}
   ]
 }

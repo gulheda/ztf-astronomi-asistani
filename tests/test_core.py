@@ -160,6 +160,12 @@ class AssistantTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             parse_query("son 24 saatteki olaylari gosterin bogus")
 
+    def test_calendar_period_words_give_clear_error(self):
+        for q in ("bu hafta olaylar", "gecen hafta supernovalar", "simdi adaylar", "bu aksam r bandi olaylar"):
+            with self.assertRaisesRegex(ValueError, "Takvim dönemi veya belirsiz zaman desteklenmez"):
+                parse_query(q)
+        self.assertEqual(parse_query("son 7 gunde olaylar").hours, 168)
+
     def test_ortaya_cikan_filler(self):
         self.assertEqual(parse_query("son 24 saatte ortaya cikan olaylari goster").hours, 24)
         self.assertEqual(parse_query("son 3 gunde ortaya cikan supernovalar").kind, "supernova")

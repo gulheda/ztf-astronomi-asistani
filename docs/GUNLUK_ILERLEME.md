@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-10
+Takvim dönemi ve belirsiz zaman sözcükleri ("bu hafta", "geçen hafta", "şimdi", "bu akşam") artık yanıltıcı "Desteklenmeyen ifade: bu" yerine açık "Takvim dönemi veya belirsiz zaman desteklenmez ... Göreli süre yazın" hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 299'dan 303 sorguya çıkarıldı (U112-U115, hepsi reddedilen); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-09
 Çelişkili çift ifadeler artık açık hata veriyor: "son 2 gün son 3 gün" için "Zaman aralığı iki kez verilmiş", "en parlak ... en yeni" için "Sıralama iki kez verilmiş" (önceden yanıltıcı "Desteklenmeyen ifade: son/en" deniyordu; birim testi eklendi, tek zaman/tek sıralı sorgular etkilenmedi). Değerlendirme seti 297'den 299 sorguya çıkarıldı (U110, U111; ikisi de reddedilen); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 

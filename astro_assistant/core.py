@@ -151,6 +151,8 @@ def parse_query(text):
             raise ValueError("Parlaklık sıfatı tek başına desteklenmez: '%s'. Sıralama için 'en parlak' yazın. Örnek: Son 24 saatteki en parlak olaylar" % token)
         elif token in ("dun", "dunku", "dunun", "bugun", "bugunku", "bugunun", "yarin"):
             raise ValueError("Takvim günü desteklenmez: '%s'. Göreli süre yazın. Örnek: Son 24 saatteki olaylar" % token)
+        elif token in ("bu", "gecen", "simdi", "simdiki", "su"):
+            raise ValueError("Takvim dönemi veya belirsiz zaman desteklenmez: '%s'. Göreli süre yazın. Örnek: Son 24 saatteki olaylar" % token)
         elif token in ("sayisi", "sayisini", "kac", "kactir"):
             raise ValueError("Sayım sorusu desteklenmez: '%s'. Olayları listeleyin. Örnek: Son 24 saatteki olaylar" % token)
         elif token in ("var", "yok", "mi", "mu"):
