@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-11
+Ayrılma hâlli takvim günü sözcükleri ("dünden beri", "bugünden itibaren", "yarından") artık yanıltıcı "Desteklenmeyen ifade: dunden" yerine "Takvim günü desteklenmez ... Göreli süre yazın" hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 303'ten 305 sorguya çıkarıldı (U116, U117, ikisi de reddedilen); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-10
 Takvim dönemi ve belirsiz zaman sözcükleri ("bu hafta", "geçen hafta", "şimdi", "bu akşam") artık yanıltıcı "Desteklenmeyen ifade: bu" yerine açık "Takvim dönemi veya belirsiz zaman desteklenmez ... Göreli süre yazın" hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 299'dan 303 sorguya çıkarıldı (U112-U115, hepsi reddedilen); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 

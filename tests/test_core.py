@@ -66,6 +66,12 @@ class AssistantTests(unittest.TestCase):
                 parse_query(text)
             self.assertIn("Takvim günü desteklenmez: '%s'" % word, str(ctx.exception))
 
+    def test_calendar_day_ablative_forms_have_clear_error(self):
+        for text, word in (("dünden beri gelen olaylar", "dunden"), ("bugünden itibaren supernovalar", "bugunden"), ("yarından sonra adaylar", "yarindan")):
+            with self.assertRaises(ValueError) as ctx:
+                parse_query(text)
+            self.assertIn("Takvim günü desteklenmez: '%s'" % word, str(ctx.exception))
+
     def test_zarfinda_is_time_suffix(self):
         self.assertEqual(parse_query("son 24 saat zarfindaki olaylar").hours, 24)
         self.assertEqual(parse_query("son 3 gun zarfinda olaylar").hours, 72)

@@ -304,6 +304,8 @@
     {"id": "U112", "text": "bu hafta olaylar", "reject": "parse", "note": "bu hafta takvim donemi acik hata ile reddedilmeli"},
     {"id": "U113", "text": "geçen hafta supernovalar", "reject": "parse", "note": "gecen hafta takvim donemi acik hata ile reddedilmeli"},
     {"id": "U114", "text": "şimdi adaylar", "reject": "parse", "note": "simdi belirsiz zaman acik hata ile reddedilmeli"},
-    {"id": "U115", "text": "bu akşam r bandı olaylar", "reject": "parse", "note": "bu aksam takvim donemi acik hata ile reddedilmeli"}
+    {"id": "U115", "text": "bu akşam r bandı olaylar", "reject": "parse", "note": "bu aksam takvim donemi acik hata ile reddedilmeli"},
+    {"id": "U116", "text": "dünden beri gelen olaylar", "reject": "parse", "note": "dunden (ayrilma hali) takvim gunu acik hata ile reddedilmeli"},
+    {"id": "U117", "text": "bugünden itibaren supernovalar", "reject": "parse", "note": "bugunden takvim gunu acik hata ile reddedilmeli"}
   ]
 }
