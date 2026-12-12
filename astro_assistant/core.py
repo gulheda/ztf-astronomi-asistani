@@ -71,15 +71,15 @@ def parse_query(text):
         if re.search(r"\bilk\s+\d+\b", text):
             raise ValueError("Sonuç sayısı iki kez verilmiş: '%s'. Yalnızca birini yazın. Örnek: Son 24 saatteki en parlak 5 olay" % ranked[0])
         text = text[:ranked.start()] + " en %s ilk %s " % (ranked[1], ranked[2]) + text[ranked.end():]
-    if "en parlak" in text:
+    if re.search(r"\ben\s+parlak\b", text):
         recognized = True
         q.order = "brightest"
-        text = text.replace("en parlak", " ", 1)
+        text = re.sub(r"\ben\s+parlak\b", " ", text, count=1)
         if re.search(r"\ben\s+(?:yeni|parlak)\b", text):
             raise ValueError("Sıralama iki kez verilmiş. Yalnızca 'en parlak' veya 'en yeni' yazın. Örnek: Son 24 saatteki en parlak olaylar")
-    elif "en yeni" in text:
+    elif re.search(r"\ben\s+yeni\b", text):
         recognized = True
-        text = text.replace("en yeni", " ", 1)
+        text = re.sub(r"\ben\s+yeni\b", " ", text, count=1)
         if re.search(r"\ben\s+yeni\b", text):
             raise ValueError("Sıralama iki kez verilmiş. Yalnızca 'en parlak' veya 'en yeni' yazın. Örnek: Son 24 saatteki en parlak olaylar")
     elif re.search(r"\ben\s+son\b", text):

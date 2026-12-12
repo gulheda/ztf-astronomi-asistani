@@ -72,6 +72,14 @@ class AssistantTests(unittest.TestCase):
                 parse_query(text)
             self.assertIn("Takvim günü desteklenmez: '%s'" % word, str(ctx.exception))
 
+    def test_en_yeni_is_not_matched_inside_words(self):
+        # "gelen yeni" icindeki "en yeni" siralama sayilmamali (sozcuk siniri).
+        q = parse_query("son 2 saatte gelen yeni adaylar")
+        self.assertEqual((q.hours, q.order), (2, "recent"))
+        with self.assertRaises(ValueError) as ctx:
+            parse_query("gelen parlak olaylar")
+        self.assertIn("Parlaklık sıfatı", str(ctx.exception))
+
     def test_zarfinda_is_time_suffix(self):
         self.assertEqual(parse_query("son 24 saat zarfindaki olaylar").hours, 24)
         self.assertEqual(parse_query("son 3 gun zarfinda olaylar").hours, 72)

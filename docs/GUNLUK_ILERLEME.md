@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-12
+Hata düzeltildi: "gelen yeni adaylar" gibi sorgularda "gelen yeni" içindeki "en yeni" (ve "gelen parlak" içindeki "en parlak") alt dizgesi sıralama sanılıp yanıltıcı "Desteklenmeyen ifade: gel" hatası veriyordu; eşleşme artık sözcük sınırına bağlı (birim testi eklendi). Değerlendirme seti 305'ten 307 sorguya çıkarıldı (S189, U118; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-11
 Ayrılma hâlli takvim günü sözcükleri ("dünden beri", "bugünden itibaren", "yarından") artık yanıltıcı "Desteklenmeyen ifade: dunden" yerine "Takvim günü desteklenmez ... Göreli süre yazın" hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 303'ten 305 sorguya çıkarıldı (U116, U117, ikisi de reddedilen); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 
