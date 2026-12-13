@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-13
+Çözümleyici "en parlak / en yeni" sözcüğünden sonra yazıyla verilen sonuç sayısını tanıyor ("g bandında en parlak beş aday"; önceden yanıltıcı "Desteklenmeyen ifade: bes" hatası veriyordu). "en parlak bir olay" belirsiz tanımlık olabileceğinden önceki gibi reddedilmeye devam ediyor (birim testi eklendi). Değerlendirme seti 307'den 310 sorguya çıkarıldı (S190, S191, U119; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-12
 Hata düzeltildi: "gelen yeni adaylar" gibi sorgularda "gelen yeni" içindeki "en yeni" (ve "gelen parlak" içindeki "en parlak") alt dizgesi sıralama sanılıp yanıltıcı "Desteklenmeyen ifade: gel" hatası veriyordu; eşleşme artık sözcük sınırına bağlı (birim testi eklendi). Değerlendirme seti 305'ten 307 sorguya çıkarıldı (S189, U118; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 

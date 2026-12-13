@@ -298,6 +298,8 @@
     {"id": "S187", "text": "son 3 günde ortaya çıkan supernovalar", "expect": {"hours": 72, "kind": "supernova"}, "note": "'ortaya cikan' dolgu, tur korunur"},
     {"id": "S188", "text": "son 48 saatte ortaya çıkmış r bandındaki olaylar", "expect": {"hours": 48, "band": "r"}, "note": "'ortaya cikmis' dolgu"},
     {"id": "S189", "text": "son 2 saatte gelen yeni adaylar", "expect": {"hours": 2, "order": "recent"}, "note": "'gelen yeni' icindeki 'en yeni' alt dizgesi siralama sayilmamali"},
+    {"id": "S190", "text": "son 2 günde g bandında en parlak beş aday", "expect": {"hours": 48, "order": "brightest", "limit": 5, "band": "g"}, "note": "'en parlak' sonrasi yazi ile sayi sonuc sayisidir"},
+    {"id": "S191", "text": "en yeni üç supernova", "expect": {"order": "recent", "limit": 3, "kind": "supernova"}, "note": "'en yeni' sonrasi yazi ile sayi"},
     {"id": "U108", "text": "son 24 saatte ortaya çıkan olayları bogus", "reject": "parse", "note": "dolgu sonrasi bilinmeyen sozcuk reddedilmeli"},
     {"id": "U109", "text": "ortaya çıkan", "reject": "parse", "note": "yalniz dolgu sorgu degildir"},
     {"id": "U110", "text": "son 2 gün son 3 gün olaylar", "reject": "parse", "note": "cift zaman araligi acik hata ile reddedilmeli"},
@@ -308,6 +310,7 @@
     {"id": "U115", "text": "bu akşam r bandı olaylar", "reject": "parse", "note": "bu aksam takvim donemi acik hata ile reddedilmeli"},
     {"id": "U116", "text": "dünden beri gelen olaylar", "reject": "parse", "note": "dunden (ayrilma hali) takvim gunu acik hata ile reddedilmeli"},
     {"id": "U117", "text": "bugünden itibaren supernovalar", "reject": "parse", "note": "bugunden takvim gunu acik hata ile reddedilmeli"},
+    {"id": "U119", "text": "son 24 saatteki en parlak bir olay", "reject": "parse", "note": "'bir' belirsiz tanimlik olabilir; 'en parlak' sonrasi sonuc sayisina cevrilmez, acik reddedilmeli"},
     {"id": "U118", "text": "gelen parlak olaylar", "reject": "parse", "note": "'gelen parlak' icindeki 'en parlak' alt dizgesi siralama sayilmamali; yalin 'parlak' reddedilmeli"}
   ]
 }

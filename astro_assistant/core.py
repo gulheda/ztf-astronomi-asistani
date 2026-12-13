@@ -46,6 +46,10 @@ def parse_query(text):
     # Yalniz "son"/"ilk" sonrasindaki bir-on sayi sozcukleri rakama cevrilir.
     text = re.sub(r"\b(son|ilk)\s+(" + "|".join(NUMBER_WORDS) + r")\b",
                   lambda m: "%s %d" % (m[1], NUMBER_WORDS[m[2]]), text)
+    # "en parlak bes olay": siradaki sayi sozcugu sonuc sayisidir. "bir" belirsiz
+    # tanimlik olabilir ("en parlak bir olay"), bu yuzden burada cevrilmez.
+    text = re.sub(r"\ben\s+(parlak|yeni)\s+(" + "|".join(w for w in NUMBER_WORDS if w != "bir") + r")\b",
+                  lambda m: "en %s %d" % (m[1], NUMBER_WORDS[m[2]]), text)
     q = Query()
     recognized = False
     # Consume the entire supported grammar: never silently ignore unknown filters.

@@ -72,6 +72,13 @@ class AssistantTests(unittest.TestCase):
                 parse_query(text)
             self.assertIn("Takvim günü desteklenmez: '%s'" % word, str(ctx.exception))
 
+    def test_number_word_after_ranking_is_limit(self):
+        q = parse_query("son 2 günde g bandında en parlak beş aday")
+        self.assertEqual((q.order, q.limit, q.band, q.hours), ("brightest", 5, "g", 48))
+        self.assertEqual(parse_query("en yeni üç supernova").limit, 3)
+        with self.assertRaises(ValueError):
+            parse_query("son 24 saatteki en parlak bir olay")
+
     def test_en_yeni_is_not_matched_inside_words(self):
         # "gelen yeni" icindeki "en yeni" siralama sayilmamali (sozcuk siniri).
         q = parse_query("son 2 saatte gelen yeni adaylar")
