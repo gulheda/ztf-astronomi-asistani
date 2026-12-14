@@ -187,6 +187,14 @@ class AssistantTests(unittest.TestCase):
                 parse_query(q)
         self.assertEqual(parse_query("son 7 gunde olaylar").hours, 168)
 
+    def test_score_and_magnitude_filters_give_clear_error(self):
+        for q, word in (("son 3 gunde gercek skoru 0.9 ustu olaylar", "skoru"),
+                        ("gercek olasiligi en az 0.8 olan adaylar", "olasiligi"),
+                        ("son 24 saatte magnitud 19 dan parlak olaylar", "magnitud"),
+                        ("son 24 saatte skorlu adaylar", "skorlu")):
+            with self.assertRaisesRegex(ValueError, "Skor, olasılık veya büyüklük süzmesi desteklenmez: '%s'" % word):
+                parse_query(q)
+
     def test_ortaya_cikan_filler(self):
         self.assertEqual(parse_query("son 24 saatte ortaya cikan olaylari goster").hours, 24)
         self.assertEqual(parse_query("son 3 gunde ortaya cikan supernovalar").kind, "supernova")

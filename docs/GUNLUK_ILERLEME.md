@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-14
+Skor, olasılık ve büyüklük ile süzme sözcükleri ("skoru 0.9 üstü", "olasılığı", "magnitüd 19") artık yanıltıcı "Desteklenmeyen ifade: skoru" yerine "Skor, olasılık veya büyüklük süzmesi desteklenmez ..." hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 310'dan 313 sorguya çıkarıldı (U120-U122, hepsi reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-13
 Çözümleyici "en parlak / en yeni" sözcüğünden sonra yazıyla verilen sonuç sayısını tanıyor ("g bandında en parlak beş aday"; önceden yanıltıcı "Desteklenmeyen ifade: bes" hatası veriyordu). "en parlak bir olay" belirsiz tanımlık olabileceğinden önceki gibi reddedilmeye devam ediyor (birim testi eklendi). Değerlendirme seti 307'den 310 sorguya çıkarıldı (S190, S191, U119; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 
