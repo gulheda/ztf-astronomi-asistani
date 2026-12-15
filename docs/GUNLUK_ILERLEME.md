@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-15
+'Son' olmadan verilen süre ifadeleri ("3 günde adaylar", "iki günlük olaylar") artık yanıltıcı "Tek başına sayı" / "Desteklenmeyen ifade: iki" hataları yerine "Süre 'son' ile başlamalı ... Örnek: Son 3 gün içindeki olaylar" hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 313'ten 316 sorguya çıkarıldı (U123-U125, hepsi reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ve ölçüm tarihi güncellendi.
+
 ## 2026-12-14
 Skor, olasılık ve büyüklük ile süzme sözcükleri ("skoru 0.9 üstü", "olasılığı", "magnitüd 19") artık yanıltıcı "Desteklenmeyen ifade: skoru" yerine "Skor, olasılık veya büyüklük süzmesi desteklenmez ..." hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 310'dan 313 sorguya çıkarıldı (U120-U122, hepsi reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 

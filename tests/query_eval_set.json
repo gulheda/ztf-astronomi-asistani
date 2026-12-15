@@ -314,6 +314,9 @@
     {"id": "U120", "text": "son 3 günde gerçek skoru 0,9 üstü olaylar", "reject": "parse", "note": "skor ile suzme desteklenmez; acik hata ile reddedilmeli"},
     {"id": "U121", "text": "gerçek olasılığı en az 0.8 olan adaylar", "reject": "parse", "note": "olasilik esigi sorguda desteklenmez; acik hata ile reddedilmeli"},
     {"id": "U122", "text": "son 24 saatte magnitüd 19 dan parlak olaylar", "reject": "parse", "note": "buyukluk ile suzme desteklenmez; acik hata ile reddedilmeli"},
-    {"id": "U118", "text": "gelen parlak olaylar", "reject": "parse", "note": "'gelen parlak' icindeki 'en parlak' alt dizgesi siralama sayilmamali; yalin 'parlak' reddedilmeli"}
+    {"id": "U118", "text": "gelen parlak olaylar", "reject": "parse", "note": "'gelen parlak' icindeki 'en parlak' alt dizgesi siralama sayilmamali; yalin 'parlak' reddedilmeli"},
+    {"id": "U123", "text": "3 günde gelen adaylar", "reject": "parse", "note": "'son' olmadan verilen sure varsayilmaz; 'son 3 gun' yazilmasini soyleyen acik hata ile reddedilmeli"},
+    {"id": "U124", "text": "iki günlük supernovalar", "reject": "parse", "note": "'son' olmadan yazi ile verilen sure de reddedilmeli"},
+    {"id": "U125", "text": "g bandında 24 saat içinde olaylar", "reject": "parse", "note": "'son' olmadan sure reddedilmeli"}
   ]
 }

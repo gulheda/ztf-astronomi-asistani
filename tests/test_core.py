@@ -309,6 +309,15 @@ class AssistantTests(unittest.TestCase):
                 parse_query(text)
             self.assertIn(message, str(ctx.exception))
 
+    def test_duration_without_son_has_clear_error(self):
+        for text in ("3 günde adaylar", "24 saatte supernovalar", "iki günlük olaylar", "g bandında 2 hafta öncesi"):
+            with self.assertRaises(ValueError) as ctx:
+                parse_query(text)
+            self.assertIn("Süre 'son' ile başlamalı", str(ctx.exception))
+        # Mevcut gecerli kaliplar etkilenmez.
+        self.assertEqual(parse_query("son 3 gün içindeki adaylar").hours, 72)
+        self.assertEqual(parse_query("son 24 saatte en parlak 5 olay").limit, 5)
+
     def test_turkish_and_time_window(self):
         q = parse_query("SON 3 GÜNDEKİ SÜPERNOVALAR")
         self.assertEqual((q.hours, q.kind), (72, "supernova"))

@@ -50,6 +50,10 @@ def parse_query(text):
     # tanimlik olabilir ("en parlak bir olay"), bu yuzden burada cevrilmez.
     text = re.sub(r"\ben\s+(parlak|yeni)\s+(" + "|".join(w for w in NUMBER_WORDS if w != "bir") + r")\b",
                   lambda m: "en %s %d" % (m[1], NUMBER_WORDS[m[2]]), text)
+    # "3 günde", "iki günlük": 'son' olmadan verilen sure sessizce varsayilmaz; acik hata.
+    bare = re.search(r"(?<!son )(?<!ilk )(?<!parlak )(?<!yeni )\b(\d+|" + "|".join(NUMBER_WORDS) + r")\s+(saat|gun|hafta)\w*", text)
+    if bare and not re.search(r"\bson\s+" + re.escape(bare[1]) + r"\s+" + bare[2], text):
+        raise ValueError("Süre 'son' ile başlamalı: '%s'. Örnek: Son %s %s içindeki olaylar" % (bare[0], bare[1], {"saat": "saat", "gun": "gün", "hafta": "hafta"}[bare[2]]))
     q = Query()
     recognized = False
     # Consume the entire supported grammar: never silently ignore unknown filters.
