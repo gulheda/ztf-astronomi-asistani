@@ -60,6 +60,14 @@ class AssistantTests(unittest.TestCase):
                 parse_query(text)
             self.assertIn("Kesirli süre desteklenmez", str(ctx.exception))
 
+    def test_compound_word_numbers_have_clear_error(self):
+        for text in ("son on iki saatteki olaylar", "son yirmi gün içindeki adaylar", "son on beş gün"):
+            with self.assertRaises(ValueError) as ctx:
+                parse_query(text)
+            self.assertIn("bileşik sayı desteklenmez", str(ctx.exception))
+        self.assertEqual(parse_query("son on saat olaylar").hours, 10)
+        self.assertEqual(parse_query("son 12 saatteki olaylar").hours, 12)
+
     def test_calendar_day_words_have_clear_error(self):
         for text, word in (("dünkü olaylar", "dunku"), ("bugün supernovalar", "bugun")):
             with self.assertRaises(ValueError) as ctx:

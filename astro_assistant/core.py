@@ -40,6 +40,10 @@ def parse_query(text):
     word_fraction = re.search(r"\bson\s+(?:yarim|\w+\s+bucuk)\s+(?:saat|gun|hafta)", text)
     if word_fraction:
         raise ValueError("Kesirli süre desteklenmez: %s. Tam sayı kullanın. Örnek: Son 2 gündeki olaylar" % word_fraction[0])
+    # "son on iki saat", "son yirmi gun": 10'dan buyuk yazi ile sayilar yanlis yorumlanmasin.
+    big = re.search(r"\bson\s+(?:on\s+(?:bir|iki|uc|dort|bes|alti|yedi|sekiz|dokuz)|yirmi|otuz|kirk|elli|altmis|yetmis|seksen|doksan|yuz)(?:\s+\w+)?\s+(?:saat|gun|hafta)", text)
+    if big:
+        raise ValueError("Yazıyla bileşik sayı desteklenmez: '%s'. Rakam kullanın. Örnek: Son 12 saatteki olaylar" % big[0])
     text = text.replace(",", " ")
     # Bosluk/sonla cevrili noktalama ayirici sayilir; "2.5" gibi sayilar bozulmaz.
     text = re.sub(r"[.?!;]+(?=\s|$)", " ", text)
