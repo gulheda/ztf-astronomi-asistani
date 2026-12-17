@@ -17,6 +17,14 @@ class AssistantTests(unittest.TestCase):
     def run_query(self, text, **kwargs):
         return query_alerts(self.db, parse_query(text), self.now, **kwargs)
 
+    def test_order_direction_words_get_specific_error(self):
+        for text in ("son 24 saatteki olayları en parlaktan başlayarak sırala", "son 24 saatteki en eski olaylar",
+                     "son 24 saatteki olayları en yeniden sırala"):
+            with self.assertRaises(ValueError) as ctx:
+                parse_query(text)
+            self.assertIn("Sıralama yönü/biçimi desteklenmez", str(ctx.exception), text)
+        self.assertEqual(parse_query("son 24 saatteki en yeni olaylar").order, "recent")
+
     def test_duplicate_time_window_or_order_gets_specific_error(self):
         cases = (("son 2 gün son 3 gün olaylar", "Zaman aralığı iki kez verilmiş"),
                  ("son 24 saat son 1 hafta", "Zaman aralığı iki kez verilmiş"),

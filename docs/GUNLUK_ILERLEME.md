@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-17
+Sıralama yönü/biçimi sözcükleri ("en parlaktan başlayarak", "en eski", "en yeniden") artık yanıltıcı "Desteklenmeyen ifade: en" yerine "Sıralama yönü/biçimi desteklenmez ..." hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 318'den 321 sorguya çıkarıldı (U128-U130, hepsi reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-16
 10'dan büyük yazıyla bileşik sayılar ("son on iki saat", "son yirmi gün") artık yanıltıcı "Süre 'son' ile başlamalı: 'iki saat'" yerine "Yazıyla bileşik sayı desteklenmez ... Rakam kullanın" hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 316'dan 318 sorguya çıkarıldı (U126, U127, ikisi de reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 

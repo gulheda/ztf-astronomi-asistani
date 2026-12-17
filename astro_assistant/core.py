@@ -77,6 +77,9 @@ def parse_query(text):
     dim = re.search(r"\ben\s+(sonuk|soluk|zayif)\b", text)
     if dim:
         raise ValueError("Sıralama desteklenmez: '%s'. Yalnızca 'en parlak' ve varsayılan yeni-önce sıralama kullanılabilir. Örnek: Son 24 saatteki en parlak olaylar" % dim[0])
+    direction = re.search(r"\ben\s+(?:parlaktan|yeniden|eski\w*|sonuktan|soluktan|zayiftan)\b", text)
+    if direction:
+        raise ValueError("Sıralama yönü/biçimi desteklenmez: '%s'. Yalnızca 'en parlak' ve varsayılan yeni-önce sıralama kullanılabilir. Örnek: Son 24 saatteki en parlak olaylar" % direction[0])
     # "en parlak 5 olay" / "en yeni 4 olay": siradaki sayi sonuc sayisidir ("ilk N" ile ayni).
     ranked = re.search(r"\ben\s+(parlak|yeni)\s+(\d+)\b", text)
     if ranked:

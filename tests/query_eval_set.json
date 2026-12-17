@@ -319,6 +319,9 @@
     {"id": "U124", "text": "iki günlük supernovalar", "reject": "parse", "note": "'son' olmadan yazi ile verilen sure de reddedilmeli"},
     {"id": "U125", "text": "g bandında 24 saat içinde olaylar", "reject": "parse", "note": "'son' olmadan sure reddedilmeli"},
     {"id": "U126", "text": "son on iki saatteki olaylar", "reject": "parse", "note": "10'dan buyuk yazi ile bilesik sayi desteklenmez; rakam istenmeli"},
-    {"id": "U127", "text": "son yirmi gün içindeki adaylar", "reject": "parse", "note": "yazi ile onluk sayi desteklenmez; rakam istenmeli"}
+    {"id": "U127", "text": "son yirmi gün içindeki adaylar", "reject": "parse", "note": "yazi ile onluk sayi desteklenmez; rakam istenmeli"},
+    {"id": "U128", "text": "son 24 saatteki olayları en parlaktan başlayarak sırala", "reject": "parse", "note": "'en parlaktan' yon/siralama bicimi desteklenmez"},
+    {"id": "U129", "text": "son 24 saatteki en eski olaylar", "reject": "parse", "note": "'en eski' siralama desteklenmez"},
+    {"id": "U130", "text": "son 24 saatteki adayları en yeniden sırala", "reject": "parse", "note": "'en yeniden' siralama bicimi desteklenmez"}
   ]
 }
