@@ -272,6 +272,15 @@ class AssistantTests(unittest.TestCase):
             parse_query("son 24 saat bilinmeyen")
         self.assertIn("Desteklenmeyen ifade: bilinmeyen", str(ctx.exception))
 
+    def test_unsupported_band_spelling_has_clear_error(self):
+        for text in ("son 3 gün g band", "son 3 gün g-bandı adaylar", "son 24 saatte r bant olaylar"):
+            with self.assertRaises(ValueError) as ctx:
+                parse_query(text)
+            self.assertIn("Bant yazımı anlaşılmadı", str(ctx.exception))
+        # Desteklenen yazimlar etkilenmez.
+        self.assertEqual(parse_query("son 3 gün g bandında olaylar").band, "g")
+        self.assertEqual(parse_query("son 3 gün i filtresi").band, "i")
+
     def test_negation_and_count_have_clear_errors(self):
         for text in ("son 24 saatteki supernova olmayanlar", "supernova olmayan olaylar",
                      "son 24 saatteki supernovalar haric", "son 24 saatteki asteroid degil"):

@@ -115,6 +115,9 @@ def parse_query(text):
         text = text[:match.start()] + " " + text[match.end():]
         if re.search(r"\b[gri]\s+(?:(?:bandinda|filtresinde)(?:ki)?|bandi|filtresi)\b", text):
             raise ValueError("Birden fazla bant desteklenmez. Tek bant yazın. Örnek: Son 24 saatteki g bandındaki olaylar")
+    match = re.search(r"\b[gri]\s*-?\s*(?:band|bant)\w*", text)
+    if match:
+        raise ValueError("Bant yazımı anlaşılmadı: '%s'. 'g bandında', 'g bandı' veya 'g filtresi' biçimini kullanın. Örnek: Son 24 saatteki g bandındaki olaylar" % match[0])
     kinds = {"supernova": "supernova", "supernovalar": "supernova",
              "supernovalari": "supernova", "supernovalarini": "supernova",
              "supernovanin": "supernova", "supernovayi": "supernova", "supernovalarin": "supernova", "asteroid": "asteroid",

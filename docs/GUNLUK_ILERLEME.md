@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-18
+Desteklenmeyen bant yazımları ("g band", "g-bandı", "r bant") artık yanıltıcı "Desteklenmeyen ifade: g" yerine "Bant yazımı anlaşılmadı ... 'g bandında', 'g bandı' veya 'g filtresi' kullanın" hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 321'den 324 sorguya çıkarıldı (U131-U133, hepsi reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-17
 Sıralama yönü/biçimi sözcükleri ("en parlaktan başlayarak", "en eski", "en yeniden") artık yanıltıcı "Desteklenmeyen ifade: en" yerine "Sıralama yönü/biçimi desteklenmez ..." hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 318'den 321 sorguya çıkarıldı (U128-U130, hepsi reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 
