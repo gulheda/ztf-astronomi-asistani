@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-19
+Bileşik süre ifadeleri ("son 3 gün 2 saat", "son iki gün üç saat") artık ikinci süreyi sessizce tek süre sanıp yanıltıcı "Süre 'son' ile başlamalı" önerisi vermek yerine "Bileşik süre desteklenmez ... Tek bir süre yazın" hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 324'ten 327 sorguya çıkarıldı (U134-U136, hepsi reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-18
 Desteklenmeyen bant yazımları ("g band", "g-bandı", "r bant") artık yanıltıcı "Desteklenmeyen ifade: g" yerine "Bant yazımı anlaşılmadı ... 'g bandında', 'g bandı' veya 'g filtresi' kullanın" hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 321'den 324 sorguya çıkarıldı (U131-U133, hepsi reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 

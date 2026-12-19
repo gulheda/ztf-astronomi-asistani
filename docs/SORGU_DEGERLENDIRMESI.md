@@ -1,6 +1,6 @@
 # Türkçe sorgu değerlendirmesi
 
-Güncel ölçüm 18 Aralık 2026. [DENEY_PLANI.md](DENEY_PLANI.md) içindeki sorgu değerlendirmesinin uygulaması. Kullanıcı çalışması için bkz. [KULLANICI_CALISMASI.md](KULLANICI_CALISMASI.md). Günlük değişiklik ayrıntıları: [SORGU_DEGISIKLIK_GUNLUGU.md](SORGU_DEGISIKLIK_GUNLUGU.md).
+Güncel ölçüm 19 Aralık 2026. [DENEY_PLANI.md](DENEY_PLANI.md) içindeki sorgu değerlendirmesinin uygulaması. Kullanıcı çalışması için bkz. [KULLANICI_CALISMASI.md](KULLANICI_CALISMASI.md). Günlük değişiklik ayrıntıları: [SORGU_DEGISIKLIK_GUNLUGU.md](SORGU_DEGISIKLIK_GUNLUGU.md).
 
 ## Nasıl ölçülür
 
@@ -10,13 +10,13 @@ Küme: [tests/query_eval_set.json](../tests/query_eval_set.json). Beklenen koşu
 python -m tests.query_eval      # güncel sayıları yazar; bu belgedeki sayıları elle güncellemeyin
 ```
 
-## Güncel sonuç (18 Aralık 2026)
+## Güncel sonuç (19 Aralık 2026)
 
 | Ölçüt | Sonuç |
 |---|---:|
-| Sorgu sayısı | 324 (191 desteklenen, 133 desteklenmeyen) |
+| Sorgu sayısı | 327 (191 desteklenen, 136 desteklenmeyen) |
 | Koşul çözümleme ve sonuç kümesi tam eşleşmesi (desteklenen) | 191/191 |
-| Desteklenmeyen sorgunun açıkça reddi | 133/133 |
+| Desteklenmeyen sorgunun açıkça reddi | 136/136 |
 | Boş sonuçlu doğru sorgu | 15 |
 | Yerel p50 / p95 (ayrıştırma + SQLite) | ≈0,06 ms / ≈0,10 ms |
 

@@ -57,6 +57,9 @@ def parse_query(text):
     # "3 günde", "iki günlük": 'son' olmadan verilen sure sessizce varsayilmaz; acik hata.
     bare = re.search(r"(?<!son )(?<!ilk )(?<!parlak )(?<!yeni )\b(\d+|" + "|".join(NUMBER_WORDS) + r")\s+(saat|gun|hafta)\w*", text)
     if bare and not re.search(r"\bson\s+" + re.escape(bare[1]) + r"\s+" + bare[2], text):
+        # "son 3 gun 2 saat": ikinci sure, 'son' ile verilen sureyle birlesik bir ifadedir.
+        if re.search(r"\bson\s+(\d+)\s+(saat|gun|hafta)", text):
+            raise ValueError("Bileşik süre desteklenmez: '%s'. Tek bir süre yazın. Örnek: Son 3 gün içindeki olaylar" % text.strip())
         raise ValueError("Süre 'son' ile başlamalı: '%s'. Örnek: Son %s %s içindeki olaylar" % (bare[0], bare[1], {"saat": "saat", "gun": "gün", "hafta": "hafta"}[bare[2]]))
     q = Query()
     recognized = False

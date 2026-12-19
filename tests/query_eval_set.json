@@ -325,6 +325,9 @@
     {"id": "U130", "text": "son 24 saatteki adayları en yeniden sırala", "reject": "parse", "note": "'en yeniden' siralama bicimi desteklenmez"},
     {"id": "U131", "text": "son 3 gün g band", "reject": "parse", "note": "'band' (ekiz) bant yazimi desteklenmez; 'bandi/bandinda/filtresi' gerekir"},
     {"id": "U132", "text": "son 3 gün g-bandı adaylar", "reject": "parse", "note": "tireli bant yazimi desteklenmez"},
-    {"id": "U133", "text": "son 24 saatte r bant olaylar", "reject": "parse", "note": "'bant' bicimi desteklenmez; 'bandi/bandinda/filtresi' gerekir"}
+    {"id": "U133", "text": "son 24 saatte r bant olaylar", "reject": "parse", "note": "'bant' bicimi desteklenmez; 'bandi/bandinda/filtresi' gerekir"},
+    {"id": "U134", "text": "son 3 gün 2 saat", "reject": "parse", "note": "bilesik sure desteklenmez; tek sure gerekir"},
+    {"id": "U135", "text": "son 1 hafta 2 gün içindeki olaylar", "reject": "parse", "note": "bilesik sure desteklenmez; tek sure gerekir"},
+    {"id": "U136", "text": "son iki gün üç saat içindeki adaylar", "reject": "parse", "note": "bilesik sure (yaziyla) desteklenmez; tek sure gerekir"}
   ]
 }
