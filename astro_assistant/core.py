@@ -64,7 +64,7 @@ def parse_query(text):
     q = Query()
     recognized = False
     # Consume the entire supported grammar: never silently ignore unknown filters.
-    match = re.search(r"\bson\s+(?:(\d+)\s+)?(saat|gun|hafta)(?:teki|taki|te|ta|deki|daki|de|da|lik|luk|in|un|nin|i|u|yi|\s+icindeki|\s+icinde|\s+icerisindeki|\s+icerisinde|\s+boyunca|\s+zarfindaki|\s+zarfinda)?\b", text)
+    match = re.search(r"\bson\s+(?:(\d+)\s+)?(saat|gun|hafta)(?:teki|taki|te|ta|deki|daki|de|da|lik|luk|tir|tur|dir|dur|in|un|nin|i|u|yi|\s+icindeki|\s+icinde|\s+icerisindeki|\s+icerisinde|\s+boyunca|\s+zarfindaki|\s+zarfinda)?\b", text)
     if match:
         recognized = True
         q.hours = int(match[1] or 1) * {"saat": 1, "gun": 24, "hafta": 168}[match[2]]

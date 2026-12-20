@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-20
+Süreklilik ekli süre ifadeleri ("son 24 saattir", "son 3 gündür", "son 2 haftadır") artık yanıltıcı "Desteklenmeyen ifade: son" hatası yerine "son 24 saatte" ile aynı süre olarak çözümleniyor (çözümleyicide -dir/-dur ekleri; birim testi eklendi). Değerlendirme seti 327'den 330 sorguya çıkarıldı (S192-S194, desteklenen; beklenen davranış önce elle yazıldı, üçü de önceki gramerde reddediliyordu); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-19
 Bileşik süre ifadeleri ("son 3 gün 2 saat", "son iki gün üç saat") artık ikinci süreyi sessizce tek süre sanıp yanıltıcı "Süre 'son' ile başlamalı" önerisi vermek yerine "Bileşik süre desteklenmez ... Tek bir süre yazın" hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 324'ten 327 sorguya çıkarıldı (U134-U136, hepsi reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 

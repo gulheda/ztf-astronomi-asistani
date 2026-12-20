@@ -353,6 +353,13 @@ class AssistantTests(unittest.TestCase):
             parse_query("3 günde adaylar")
         self.assertIn("Süre 'son' ile başlamalı", str(ctx.exception))
 
+    def test_continuity_suffix_after_duration(self):
+        # "son 24 saattir" = "son 24 saatte": -dir/-dur eki sureyi degistirmez.
+        self.assertEqual(parse_query("son 24 saattir gelen olaylar").hours, 24)
+        self.assertEqual(parse_query("son 3 gündür gözlenen supernovalar").hours, 72)
+        q = parse_query("son 2 haftadır gelen g bandındaki adaylar")
+        self.assertEqual((q.hours, q.band), (336, "g"))
+
     def test_turkish_and_time_window(self):
         q = parse_query("SON 3 GÜNDEKİ SÜPERNOVALAR")
         self.assertEqual((q.hours, q.kind), (72, "supernova"))
