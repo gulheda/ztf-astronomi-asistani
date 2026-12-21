@@ -331,6 +331,11 @@
     {"id": "U133", "text": "son 24 saatte r bant olaylar", "reject": "parse", "note": "'bant' bicimi desteklenmez; 'bandi/bandinda/filtresi' gerekir"},
     {"id": "U134", "text": "son 3 gün 2 saat", "reject": "parse", "note": "bilesik sure desteklenmez; tek sure gerekir"},
     {"id": "U135", "text": "son 1 hafta 2 gün içindeki olaylar", "reject": "parse", "note": "bilesik sure desteklenmez; tek sure gerekir"},
-    {"id": "U136", "text": "son iki gün üç saat içindeki adaylar", "reject": "parse", "note": "bilesik sure (yaziyla) desteklenmez; tek sure gerekir"}
+    {"id": "U136", "text": "son iki gün üç saat içindeki adaylar", "reject": "parse", "note": "bilesik sure (yaziyla) desteklenmez; tek sure gerekir"},
+    {"id": "S195", "text": "son 36 saat içinde g bandında 5 tane asteroid", "expect": {"hours": 36, "limit": 5, "kind": "asteroid", "band": "g"}, "note": "'ilk' olmadan 'N tane' sonuc sayisidir"},
+    {"id": "S196", "text": "üç adet supernova göster", "expect": {"hours": 24, "limit": 3, "kind": "supernova"}, "note": "yaziyla sayi + 'adet' sonuc sayisidir"},
+    {"id": "S197", "text": "son 3 günde r bandında en parlak 2 tane aday", "expect": {"hours": 72, "order": "brightest", "limit": 2, "band": "r"}, "note": "siralama + 'N tane'"},
+    {"id": "U137", "text": "ilk 3 olay 5 tane", "reject": "parse", "note": "sonuc sayisi iki kez verilmis ('ilk N' ve 'N tane')"},
+    {"id": "U138", "text": "son 24 saatte 0 tane olay", "reject": "parse", "note": "sayi siniri 'N tane' icin de gecerli"}
   ]
 }

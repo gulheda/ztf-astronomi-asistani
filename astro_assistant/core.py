@@ -83,6 +83,13 @@ def parse_query(text):
     direction = re.search(r"\ben\s+(?:parlaktan|yeniden|eski\w*|sonuktan|soluktan|zayiftan)\b", text)
     if direction:
         raise ValueError("Sıralama yönü/biçimi desteklenmez: '%s'. Yalnızca 'en parlak' ve varsayılan yeni-önce sıralama kullanılabilir. Örnek: Son 24 saatteki en parlak olaylar" % direction[0])
+    # "5 tane asteroid", "uc adet aday": "ilk N" olmadan verilen adet de sonuc sayisidir.
+    counted = re.search(r"(?<!ilk )(?<!parlak )(?<!yeni )\b(\d+|" + "|".join(NUMBER_WORDS) + r")\s+(?:tane|adet)\b", text)
+    if counted:
+        if re.search(r"\bilk\s+\d+\b", text):
+            raise ValueError("Sonuç sayısı iki kez verilmiş: '%s'. Yalnızca birini yazın. Örnek: Son 24 saatteki ilk 5 olay" % counted[0])
+        number = counted[1] if counted[1].isdigit() else str(NUMBER_WORDS[counted[1]])
+        text = text[:counted.start()] + " ilk " + number + " " + text[counted.end():]
     # "en parlak 5 olay" / "en yeni 4 olay": siradaki sayi sonuc sayisidir ("ilk N" ile ayni).
     ranked = re.search(r"\ben\s+(parlak|yeni)\s+(\d+)\b", text)
     if ranked:

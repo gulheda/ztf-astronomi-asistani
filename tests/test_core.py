@@ -322,6 +322,14 @@ class AssistantTests(unittest.TestCase):
         query = parse_query("yeni supernova adayları")
         self.assertEqual((query.kind, query.order, query.hours), ("supernova", "recent", 24))
 
+    def test_count_with_tane_or_adet_is_result_limit(self):
+        self.assertEqual(parse_query("g bandinda 5 tane asteroid").limit, 5)
+        self.assertEqual(parse_query("üç adet supernova").limit, 3)
+        self.assertEqual(parse_query("ilk 5 tane olay").limit, 5)
+        with self.assertRaises(ValueError) as ctx:
+            parse_query("ilk 3 olay 5 tane")
+        self.assertIn("iki kez", str(ctx.exception))
+
     def test_repeated_kind_band_and_bare_number_have_clear_errors(self):
         cases = {"son 24 saatte supernova asteroid": "Birden fazla tür",
                  "son 24 saatte supernova supernova": "Birden fazla tür",

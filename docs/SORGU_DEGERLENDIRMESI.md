@@ -1,6 +1,6 @@
 # Türkçe sorgu değerlendirmesi
 
-Güncel ölçüm 20 Aralık 2026. [DENEY_PLANI.md](DENEY_PLANI.md) içindeki sorgu değerlendirmesinin uygulaması. Kullanıcı çalışması için bkz. [KULLANICI_CALISMASI.md](KULLANICI_CALISMASI.md). Günlük değişiklik ayrıntıları: [SORGU_DEGISIKLIK_GUNLUGU.md](SORGU_DEGISIKLIK_GUNLUGU.md).
+Güncel ölçüm 21 Aralık 2026. [DENEY_PLANI.md](DENEY_PLANI.md) içindeki sorgu değerlendirmesinin uygulaması. Kullanıcı çalışması için bkz. [KULLANICI_CALISMASI.md](KULLANICI_CALISMASI.md). Günlük değişiklik ayrıntıları: [SORGU_DEGISIKLIK_GUNLUGU.md](SORGU_DEGISIKLIK_GUNLUGU.md).
 
 ## Nasıl ölçülür
 
@@ -10,14 +10,14 @@ Küme: [tests/query_eval_set.json](../tests/query_eval_set.json). Beklenen koşu
 python -m tests.query_eval      # güncel sayıları yazar; bu belgedeki sayıları elle güncellemeyin
 ```
 
-## Güncel sonuç (19 Aralık 2026)
+## Güncel sonuç (21 Aralık 2026)
 
 | Ölçüt | Sonuç |
 |---|---:|
-| Sorgu sayısı | 330 (194 desteklenen, 136 desteklenmeyen) |
-| Koşul çözümleme ve sonuç kümesi tam eşleşmesi (desteklenen) | 194/194 |
-| Desteklenmeyen sorgunun açıkça reddi | 136/136 |
-| Boş sonuçlu doğru sorgu | 15 |
+| Sorgu sayısı | 335 (197 desteklenen, 138 desteklenmeyen) |
+| Koşul çözümleme ve sonuç kümesi tam eşleşmesi (desteklenen) | 197/197 |
+| Desteklenmeyen sorgunun açıkça reddi | 138/138 |
+| Boş sonuçlu doğru sorgu | 16 |
 | Yerel p50 / p95 (ayrıştırma + SQLite) | ≈0,06 ms / ≈0,10 ms |
 
 Plan hedefleri (≥%90 tam eşleşme, sessiz filtre kaybı yok) karşılandı. Bunlar proje kararıdır, bilimsel eşik değildir.

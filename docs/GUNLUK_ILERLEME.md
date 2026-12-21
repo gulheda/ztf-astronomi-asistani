@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-21
+"İlk" olmadan verilen adet ifadeleri ("g bandında 5 tane asteroid", "üç adet supernova", "en parlak 2 tane aday") önceden yanıltıcı "Tek başına sayı desteklenmez" hatasıyla reddediliyordu; artık sonuç sayısı olarak çözümleniyor ("ilk 3 olay 5 tane" gibi çift sayı ve 0 sınırı açık hata veriyor; birim testi eklendi). Değerlendirme seti 330'dan 335 sorguya çıkarıldı (S195-S197 desteklenen, U137-U138 reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ve tarihleri ölçüme göre güncellendi.
+
 ## 2026-12-20
 Süreklilik ekli süre ifadeleri ("son 24 saattir", "son 3 gündür", "son 2 haftadır") artık yanıltıcı "Desteklenmeyen ifade: son" hatası yerine "son 24 saatte" ile aynı süre olarak çözümleniyor (çözümleyicide -dir/-dur ekleri; birim testi eklendi). Değerlendirme seti 327'den 330 sorguya çıkarıldı (S192-S194, desteklenen; beklenen davranış önce elle yazıldı, üçü de önceki gramerde reddediliyordu); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 
