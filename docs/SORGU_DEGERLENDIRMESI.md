@@ -30,4 +30,4 @@ Plan hedefleri (≥%90 tam eşleşme, sessiz filtre kaybı yok) karşılandı. B
 
 ## Desteklenen kapsam (özet)
 
-Zaman penceresi (saat, gün, hafta; bir–on yazıyla sayılar), tek tür (supernova, asteroid), tek bant (g, r, i), "en yeni" ve "en parlak" (bant gerektirir), "ilk N" (veya sıralama sözcüğünden hemen sonra "en parlak 5"), eklerin ve dolgu sözcüklerinin ("olaylar", "adaylar", "göster", "listele" vb.) anlamı değiştirmeyen biçimleri. Ayrıntı ve sınırlar için [tests/query_eval_set.json](../tests/query_eval_set.json) ve `astro_assistant/core.py`.
+Zaman penceresi (saat, gün, hafta; bir–on yazıyla sayılar), tek tür (supernova, asteroid), tek bant (g, r, i), "en yeni" ve "en parlak" (bant gerektirir), "ilk N" (ya da "5 tane", "üç adet"; veya sıralama sözcüğünden hemen sonra "en parlak 5"), eklerin ve dolgu sözcüklerinin ("olaylar", "adaylar", "göster", "listele" vb.) anlamı değiştirmeyen biçimleri. Ayrıntı ve sınırlar için [tests/query_eval_set.json](../tests/query_eval_set.json) ve `astro_assistant/core.py`.
