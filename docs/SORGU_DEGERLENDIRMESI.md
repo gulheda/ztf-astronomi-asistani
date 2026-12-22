@@ -10,15 +10,15 @@ Küme: [tests/query_eval_set.json](../tests/query_eval_set.json). Beklenen koşu
 python -m tests.query_eval      # güncel sayıları yazar; bu belgedeki sayıları elle güncellemeyin
 ```
 
-## Güncel sonuç (21 Aralık 2026)
+## Güncel sonuç (22 Aralık 2026)
 
 | Ölçüt | Sonuç |
 |---|---:|
-| Sorgu sayısı | 335 (197 desteklenen, 138 desteklenmeyen) |
+| Sorgu sayısı | 338 (197 desteklenen, 141 desteklenmeyen) |
 | Koşul çözümleme ve sonuç kümesi tam eşleşmesi (desteklenen) | 197/197 |
-| Desteklenmeyen sorgunun açıkça reddi | 138/138 |
+| Desteklenmeyen sorgunun açıkça reddi | 141/141 |
 | Boş sonuçlu doğru sorgu | 16 |
-| Yerel p50 / p95 (ayrıştırma + SQLite) | ≈0,06 ms / ≈0,10 ms |
+| Yerel p50 / p95 (ayrıştırma + SQLite) | ≈0,07 ms / ≈0,15 ms |
 
 Plan hedefleri (≥%90 tam eşleşme, sessiz filtre kaybı yok) karşılandı. Bunlar proje kararıdır, bilimsel eşik değildir.
 

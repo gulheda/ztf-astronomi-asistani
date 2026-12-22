@@ -88,6 +88,15 @@ class AssistantTests(unittest.TestCase):
                 parse_query(text)
             self.assertIn("Takvim günü desteklenmez: '%s'" % word, str(ctx.exception))
 
+    def test_kind_in_locative_or_ablative_has_clear_error(self):
+        for text, word in (("son 6 saatteki asteroidlerden r bandında olanlar", "asteroidlerden"),
+                           ("son 12 saatte supernovada en parlak 3", "supernovada"),
+                           ("son 2 günde asteroitlerde olaylar", "asteroitlerde"),
+                           ("son 24 saatteki supernovalardan", "supernovalardan")):
+            with self.assertRaises(ValueError) as ctx:
+                parse_query(text)
+            self.assertIn("Tür sözcüğü bulunma/ayrılma hâlinde desteklenmez: '%s'" % word, str(ctx.exception))
+
     def test_number_word_after_ranking_is_limit(self):
         q = parse_query("son 2 günde g bandında en parlak beş aday")
         self.assertEqual((q.order, q.limit, q.band, q.hours), ("brightest", 5, "g", 48))

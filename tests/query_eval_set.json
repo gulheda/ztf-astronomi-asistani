@@ -336,6 +336,9 @@
     {"id": "S196", "text": "üç adet supernova göster", "expect": {"hours": 24, "limit": 3, "kind": "supernova"}, "note": "yaziyla sayi + 'adet' sonuc sayisidir"},
     {"id": "S197", "text": "son 3 günde r bandında en parlak 2 tane aday", "expect": {"hours": 72, "order": "brightest", "limit": 2, "band": "r"}, "note": "siralama + 'N tane'"},
     {"id": "U137", "text": "ilk 3 olay 5 tane", "reject": "parse", "note": "sonuc sayisi iki kez verilmis ('ilk N' ve 'N tane')"},
-    {"id": "U138", "text": "son 24 saatte 0 tane olay", "reject": "parse", "note": "sayi siniri 'N tane' icin de gecerli"}
+    {"id": "U138", "text": "son 24 saatte 0 tane olay", "reject": "parse", "note": "sayi siniri 'N tane' icin de gecerli"},
+    {"id": "U139", "text": "son 6 saatteki asteroidlerden r bandında olanlar", "reject": "parse", "note": "tur sozcugu ayrilma halinde (-den); acik hata beklenir"},
+    {"id": "U140", "text": "son 12 saatte g bandında supernovada en parlak 3", "reject": "parse", "note": "tur sozcugu bulunma halinde (-da); acik hata beklenir"},
+    {"id": "U141", "text": "son 2 günde asteroitlerde r bandı", "reject": "parse", "note": "tur sozcugu bulunma halinde; 'r bandı' yazimi da gecersiz"}
   ]
 }

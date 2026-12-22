@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-22
+Tür sözcüklerinin bulunma/ayrılma hâlleri ("asteroidlerden", "supernovada", "asteroitlerde") artık yanıltıcı "Desteklenmeyen ifade" yerine "Tür sözcüğü bulunma/ayrılma hâlinde desteklenmez ... Yalın veya belirtme hâli kullanın" hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 335'ten 338 sorguya çıkarıldı (U139-U141, hepsi reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-21
 "İlk" olmadan verilen adet ifadeleri ("g bandında 5 tane asteroid", "üç adet supernova", "en parlak 2 tane aday") önceden yanıltıcı "Tek başına sayı desteklenmez" hatasıyla reddediliyordu; artık sonuç sayısı olarak çözümleniyor ("ilk 3 olay 5 tane" gibi çift sayı ve 0 sınırı açık hata veriyor; birim testi eklendi). Değerlendirme seti 330'dan 335 sorguya çıkarıldı (S195-S197 desteklenen, U137-U138 reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ve tarihleri ölçüme göre güncellendi.
 

@@ -171,6 +171,8 @@ def parse_query(text):
             raise ValueError("Tek başına sayı desteklenmez: '%s'. Sonuç sayısı için 'ilk N' yazın. Örnek: Son 24 saatteki ilk 5 olay" % token)
         elif token in participles:
             pass
+        elif re.fullmatch(r"(?:supernova|asteroid|asteroit)(?:lar|ler)?(?:da|de|ta|te|dan|den|tan|ten)", token):
+            raise ValueError("Tür sözcüğü bulunma/ayrılma hâlinde desteklenmez: '%s'. Yalın veya belirtme hâli kullanın. Örnek: Son 24 saatteki supernovalar" % token)
         elif token in fillers:
             recognized = recognized or token not in weak_fillers
         elif token in ("olmayan", "olmayanlar", "degil", "haric", "disinda", "gozlenmemis", "gozlenmeyen", "gozlenmeyenler"):
