@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-24
+Tür sözcüğünün iyelik ekli biçimleri ("süpernovası", "süpernovasını") ve "adaylardan/olaylardan 3 tanesi" kalıbı artık çözümleniyor (öncesinde "Desteklenmeyen ifade" / "Tek başına sayı" hatasıyla reddediliyordu; beklenen davranış önce elle yazıldı). Değerlendirme seti 341'den 344 sorguya çıktı (S201-S203, hepsi desteklenen); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-23
 Sayısız "son gün/hafta" + tamlayan eki ("son günün olayları", "son haftanın supernova adayları") ve "son 24 saatin en parlak adayı r bandında" biçimleri için üç desteklenen sorgu değerlendirme setine eklendi (S198-S200; beklenen davranış önce elle yazıldı, çözümleyici zaten doğru işliyordu, değişmedi). Set 338'den 341 sorguya çıktı; README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 

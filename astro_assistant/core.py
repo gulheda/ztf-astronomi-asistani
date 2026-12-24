@@ -84,7 +84,7 @@ def parse_query(text):
     if direction:
         raise ValueError("Sıralama yönü/biçimi desteklenmez: '%s'. Yalnızca 'en parlak' ve varsayılan yeni-önce sıralama kullanılabilir. Örnek: Son 24 saatteki en parlak olaylar" % direction[0])
     # "5 tane asteroid", "uc adet aday": "ilk N" olmadan verilen adet de sonuc sayisidir.
-    counted = re.search(r"(?<!ilk )(?<!parlak )(?<!yeni )\b(\d+|" + "|".join(NUMBER_WORDS) + r")\s+(?:tane|adet)\b", text)
+    counted = re.search(r"(?<!ilk )(?<!parlak )(?<!yeni )\b(\d+|" + "|".join(NUMBER_WORDS) + r")\s+(?:tane(?:si|sini)?|adet)\b", text)
     if counted:
         if re.search(r"\bilk\s+\d+\b", text):
             raise ValueError("Sonuç sayısı iki kez verilmiş: '%s'. Yalnızca birini yazın. Örnek: Son 24 saatteki ilk 5 olay" % counted[0])
@@ -134,7 +134,7 @@ def parse_query(text):
              "asteroidler": "asteroid", "asteroidleri": "asteroid", "asteroidlerini": "asteroid",
              "asteroidin": "asteroid", "asteroidi": "asteroid", "asteroiti": "asteroid", "asteroidlerin": "asteroid",
              "asteroit": "asteroid", "asteroitin": "asteroid", "asteroitlerin": "asteroid", "asteroitler": "asteroid", "asteroitleri": "asteroid", "asteroitlerini": "asteroid",
-             "supernovaya": "supernova", "supernovalara": "supernova", "asteroide": "asteroid",
+             "supernovaya": "supernova", "supernovasi": "supernova", "supernovasini": "supernova", "supernovasinin": "supernova", "supernovalara": "supernova", "asteroide": "asteroid",
              "asteroidlere": "asteroid", "asteroite": "asteroid", "asteroitlere": "asteroid"}
     tokens = re.findall(r"\S+", text)
     fillers = {"olay", "olayi", "olaylar", "olaylari", "olaylarini", "gercek", "aday", "adayi", "adayini", "olayini", "adaylar", "adaylari", "adaylarini",
@@ -145,7 +145,8 @@ def parse_query(text):
                "gosterebilir", "listeleyebilir", "getirebilir", "verebilir", "gorebilir", "miyim", "miyiz", "goruntuleyebilir", "raporlanan", "eklenen", "yayinlanan",
                "yakalanan", "saptanan", "gorulen", "algilanan",
                "adaylarina", "olaylarina", "uyarilarina", "alertlerine", "gozlemlenen", "gozlemlenmis",
-               "gosterin", "getirin", "verin", "gor", "olaylara", "adaylara", "uyarilara", "alertlere"}
+               "gosterin", "getirin", "verin", "gor", "olaylara", "adaylara", "uyarilara", "alertlere",
+               "adaylardan", "olaylardan", "adaylarindan", "olaylarindan"}
     # Tek basina sorgu tanima saymayan dolgu sozcukleri (fiiller, nezaket, yonelme halleri).
     weak_fillers = {"lutfen", "goruntule", "ver", "bul", "bak", "bana", "icin", "ait", "listeler", "listelersin", "listeleyin", "gosterir", "gosterirsin", "getirir", "verir", "misin", "misiniz", "gosterebilir", "listeleyebilir", "getirebilir", "verebilir", "gorebilir", "miyim", "miyiz", "goruntuleyebilir", "raporlanan", "eklenen", "yayinlanan", "yakalanan", "saptanan", "gorulen", "algilanan", "gozlemlenen", "gozlemlenmis", "adaylarina", "olaylarina", "uyarilarina", "alertlerine", "tane", "tanesi", "tanesini", "adet", "tum", "butun", "gozlenen", "gelen", "gozlenmis", "gelmis", "listesi", "olan", "neler", "nelerdir", "nedir", "olanlar", "gelenler", "gozlenenler",
                     "gosterin", "getirin", "verin", "gor", "olaylara", "adaylara", "uyarilara", "alertlere",
