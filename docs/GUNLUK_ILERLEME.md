@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-25
+"En son 5 olay" / "son 2 günün en son 4 supernovası" kalıbı önceden yanıltıcı "Tek başına sayı" hatasıyla reddediliyordu; artık "en yeni N" gibi sonuç sayısı olarak çözümleniyor ("en son 3 gün" süre olarak kalır; "en son 5 olay ilk 3" açık hata verir; birim testi eklendi). Değerlendirme seti 344'ten 347 sorguya çıktı (S204-S205 desteklenen, U142 reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-24
 Tür sözcüğünün iyelik ekli biçimleri ("süpernovası", "süpernovasını") ve "adaylardan/olaylardan 3 tanesi" kalıbı artık çözümleniyor (öncesinde "Desteklenmeyen ifade" / "Tek başına sayı" hatasıyla reddediliyordu; beklenen davranış önce elle yazıldı). Değerlendirme seti 341'den 344 sorguya çıktı (S201-S203, hepsi desteklenen); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 

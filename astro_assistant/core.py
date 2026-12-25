@@ -91,7 +91,8 @@ def parse_query(text):
         number = counted[1] if counted[1].isdigit() else str(NUMBER_WORDS[counted[1]])
         text = text[:counted.start()] + " ilk " + number + " " + text[counted.end():]
     # "en parlak 5 olay" / "en yeni 4 olay": siradaki sayi sonuc sayisidir ("ilk N" ile ayni).
-    ranked = re.search(r"\ben\s+(parlak|yeni)\s+(\d+)\b", text)
+    # "en son 5 olay" da aynidir; "en son 3 gun" ise sure oldugu icin buraya girmez.
+    ranked = re.search(r"\ben\s+(parlak|yeni|son)\s+(\d+)\b(?!\s+(?:saat|gun|hafta))", text)
     if ranked:
         if re.search(r"\bilk\s+\d+\b", text):
             raise ValueError("Sonuç sayısı iki kez verilmiş: '%s'. Yalnızca birini yazın. Örnek: Son 24 saatteki en parlak 5 olay" % ranked[0])

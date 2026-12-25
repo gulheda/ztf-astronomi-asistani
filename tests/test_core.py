@@ -25,6 +25,14 @@ class AssistantTests(unittest.TestCase):
             self.assertIn("Sıralama yönü/biçimi desteklenmez", str(ctx.exception), text)
         self.assertEqual(parse_query("son 24 saatteki en yeni olaylar").order, "recent")
 
+    def test_en_son_n_means_newest_n(self):
+        q = parse_query("son 24 saatteki en son 5 olay")
+        self.assertEqual((q.hours, q.order, q.limit), (24, "recent", 5))
+        self.assertEqual(parse_query("en son 3 aday").limit, 3)
+        with self.assertRaises(ValueError) as ctx:
+            parse_query("en son 5 olay ilk 3")
+        self.assertIn("Sonuç sayısı iki kez verilmiş", str(ctx.exception))
+
     def test_duplicate_time_window_or_order_gets_specific_error(self):
         cases = (("son 2 gün son 3 gün olaylar", "Zaman aralığı iki kez verilmiş"),
                  ("son 24 saat son 1 hafta", "Zaman aralığı iki kez verilmiş"),
