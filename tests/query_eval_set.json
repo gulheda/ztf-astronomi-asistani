@@ -343,11 +343,14 @@
     {"id": "S203", "text": "son 2 gündeki adaylardan 3 tanesi", "expect": {"hours": 48, "limit": 3}, "note": "ayrilma halli aday + N tanesi"},
     {"id": "S204", "text": "son 24 saatteki en son 5 olay", "expect": {"hours": 24, "limit": 5}, "note": "'en son N' = en yeni N (onceden 'Tek basina sayi' hatasi)"},
     {"id": "S205", "text": "son 2 günün en son 4 supernovası", "expect": {"hours": 48, "limit": 4, "kind": "supernova"}, "note": "en son N + tur iyelik eki"},
+    {"id": "S206", "text": "son 24 saatteki asteroidler hangileri", "expect": {"hours": 24, "kind": "asteroid"}, "note": "liste soru sozcugu 'hangileri' ('neler' gibi dolgu; onceden 'Desteklenmeyen ifade')"},
+    {"id": "S207", "text": "son 3 günde gelen hangi supernova adayları", "expect": {"hours": 72, "kind": "supernova"}, "note": "'hangi' soru sifati dolgu"},
     {"id": "U137", "text": "ilk 3 olay 5 tane", "reject": "parse", "note": "sonuc sayisi iki kez verilmis ('ilk N' ve 'N tane')"},
     {"id": "U138", "text": "son 24 saatte 0 tane olay", "reject": "parse", "note": "sayi siniri 'N tane' icin de gecerli"},
     {"id": "U139", "text": "son 6 saatteki asteroidlerden r bandında olanlar", "reject": "parse", "note": "tur sozcugu ayrilma halinde (-den); acik hata beklenir"},
     {"id": "U140", "text": "son 12 saatte g bandında supernovada en parlak 3", "reject": "parse", "note": "tur sozcugu bulunma halinde (-da); acik hata beklenir"},
     {"id": "U141", "text": "son 2 günde asteroitlerde r bandı", "reject": "parse", "note": "tur sozcugu bulunma halinde; 'r bandı' yazimi da gecersiz"},
-    {"id": "U142", "text": "en son 5 olay ilk 3", "reject": "parse", "note": "sonuc sayisi iki kez; acik hata beklenir"}
+    {"id": "U142", "text": "en son 5 olay ilk 3", "reject": "parse", "note": "sonuc sayisi iki kez; acik hata beklenir"},
+    {"id": "U143", "text": "hangileri", "reject": "parse", "note": "yalniz soru sozcugu; olay sorgusu degil"}
   ]
 }

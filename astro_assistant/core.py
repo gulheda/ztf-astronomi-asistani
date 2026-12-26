@@ -152,7 +152,7 @@ def parse_query(text):
     weak_fillers = {"lutfen", "goruntule", "ver", "bul", "bak", "bana", "icin", "ait", "listeler", "listelersin", "listeleyin", "gosterir", "gosterirsin", "getirir", "verir", "misin", "misiniz", "gosterebilir", "listeleyebilir", "getirebilir", "verebilir", "gorebilir", "miyim", "miyiz", "goruntuleyebilir", "raporlanan", "eklenen", "yayinlanan", "yakalanan", "saptanan", "gorulen", "algilanan", "gozlemlenen", "gozlemlenmis", "adaylarina", "olaylarina", "uyarilarina", "alertlerine", "tane", "tanesi", "tanesini", "adet", "tum", "butun", "gozlenen", "gelen", "gozlenmis", "gelmis", "listesi", "olan", "neler", "nelerdir", "nedir", "olanlar", "gelenler", "gozlenenler",
                     "gosterin", "getirin", "verin", "gor", "olaylara", "adaylara", "uyarilara", "alertlere",
                     "goruntuleyin", "listeleyiniz", "gosteriniz", "getiriniz", "veriniz", "goruntuleyiniz", "bulur", "musun", "musunuz",
-                    "ortaya", "cikan", "cikanlar", "cikmis"}
+                    "ortaya", "cikan", "cikanlar", "cikmis", "hangi", "hangileri", "hangisi"}
     fillers |= weak_fillers  # zayif dolgu sozcukleri de dolgudur
     # "-mis" sifat-fiilleri anlami degistirmez; tek basina sorgu tanima saymaz.
     participles = {"kaydedilmis", "edilmis", "bulunmus", "yakalanmis", "saptanmis", "gorulmus",
