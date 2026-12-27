@@ -351,6 +351,9 @@
     {"id": "U140", "text": "son 12 saatte g bandında supernovada en parlak 3", "reject": "parse", "note": "tur sozcugu bulunma halinde (-da); acik hata beklenir"},
     {"id": "U141", "text": "son 2 günde asteroitlerde r bandı", "reject": "parse", "note": "tur sozcugu bulunma halinde; 'r bandı' yazimi da gecersiz"},
     {"id": "U142", "text": "en son 5 olay ilk 3", "reject": "parse", "note": "sonuc sayisi iki kez; acik hata beklenir"},
-    {"id": "U143", "text": "hangileri", "reject": "parse", "note": "yalniz soru sozcugu; olay sorgusu degil"}
+    {"id": "U143", "text": "hangileri", "reject": "parse", "note": "yalniz soru sozcugu; olay sorgusu degil"},
+    {"id": "U144", "text": "son ay içindeki adaylar", "reject": "parse", "note": "sayisiz desteklenmeyen birim (ay); acik hata beklenir"},
+    {"id": "U145", "text": "son yıl supernova adayları", "reject": "parse", "note": "sayisiz desteklenmeyen birim (yil); acik hata beklenir"},
+    {"id": "U146", "text": "son dakika olayları", "reject": "parse", "note": "sayisiz desteklenmeyen birim (dakika); acik hata beklenir"}
   ]
 }

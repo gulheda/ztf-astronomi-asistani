@@ -72,7 +72,9 @@ def parse_query(text):
         again = re.search(r"\bson\s+(?:\d+\s+)?(?:saat|gun|hafta)\w*", text)
         if again:
             raise ValueError("Zaman aralığı iki kez verilmiş: '%s'. Yalnızca birini yazın. Örnek: Son 24 saatteki olaylar" % again[0])
-    unit = re.search(r"\bson\s+\d+\s+(dakika|saniye|ay|yil|sene)\w*", text)
+    unit = re.search(r"\bson\s+(?:\d+\s+(dakika|saniye|ay|yil|sene)\w*|(dakika|saniye|ay|yil|sene)(?:da|de|daki|deki|lik|in|i)?\b)", text)
+    if unit:
+        unit = (unit[0], unit[1] or unit[2])
     if unit and not match:
         raise ValueError("Desteklenmeyen zaman birimi: %s. Saat, gün veya hafta kullanın. Örnek: Son 24 saatteki olaylar" % unit[1])
     if not 1 <= q.hours <= 24 * 365:

@@ -52,6 +52,12 @@ class AssistantTests(unittest.TestCase):
             with self.assertRaises(ValueError) as ctx:
                 parse_query(text)
             self.assertIn("zaman birimi: " + unit, str(ctx.exception))
+        # Sayisiz biçim ("son ay") de yanıltıcı "Desteklenmeyen ifade: son" yerine birimi adlandırır.
+        for text, unit in (("son ay içindeki adaylar", "ay"), ("son yıl supernova adayları", "yil"),
+                           ("son dakika olayları", "dakika")):
+            with self.assertRaises(ValueError) as ctx:
+                parse_query(text)
+            self.assertIn("zaman birimi: " + unit, str(ctx.exception))
         # Desteklenen birimler ve ay/yil ile baslayan baska sozcukler etkilenmez.
         self.assertEqual(parse_query("son 2 hafta olaylar").hours, 336)
 

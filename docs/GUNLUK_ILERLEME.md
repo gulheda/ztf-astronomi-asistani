@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-27
+Sayısız desteklenmeyen süre birimleri ("son ay içindeki adaylar", "son yıl", "son dakika olayları") önceden yanıltıcı "Desteklenmeyen ifade: son" hatası veriyordu; artık "Desteklenmeyen zaman birimi: ay. Saat, gün veya hafta kullanın" hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 350'den 353 sorguya çıktı (U144-U146, hepsi reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-26
 Liste soru sözcükleri "hangi / hangileri / hangisi" artık dolgu sayılıyor ("son 24 saatteki asteroidler hangileri"; önceden yanıltıcı "Desteklenmeyen ifade: hangileri" hatasıyla reddediliyordu; yalın "hangileri" reddedilmeye devam ediyor, birim testi eklendi). Değerlendirme seti 347'den 350 sorguya çıktı (S206-S207 desteklenen, U143 reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 
