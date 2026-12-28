@@ -50,6 +50,8 @@ def parse_query(text):
     # Yalniz "son"/"ilk" sonrasindaki bir-on sayi sozcukleri rakama cevrilir.
     text = re.sub(r"\b(son|ilk)\s+(" + "|".join(NUMBER_WORDS) + r")\b",
                   lambda m: "%s %d" % (m[1], NUMBER_WORDS[m[2]]), text)
+    # "en parlagi", "en parlaklari", "en parlaklar": ad olarak kullanilan sifat "en parlak" ile ayni.
+    text = re.sub(r"\ben\s+parla(?:gi|klar|klari)\b", "en parlak", text)
     # "en parlak bes olay": siradaki sayi sozcugu sonuc sayisidir. "bir" belirsiz
     # tanimlik olabilir ("en parlak bir olay"), bu yuzden burada cevrilmez.
     text = re.sub(r"\ben\s+(parlak|yeni)\s+(" + "|".join(w for w in NUMBER_WORDS if w != "bir") + r")\b",

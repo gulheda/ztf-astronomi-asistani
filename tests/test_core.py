@@ -243,6 +243,11 @@ class AssistantTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             parse_query("ortaya cikan")
 
+    def test_en_parlagi_noun_forms_mean_brightest(self):
+        for text in ("son 24 saatteki en parlagi", "en parlaklar", "en parlaklari"):
+            self.assertEqual(parse_query(text).order, "brightest")
+        self.assertEqual(parse_query("son 2 gunun en parlaklari").hours, 48)
+
     def test_hangi_question_words_are_filler(self):
         self.assertEqual(parse_query("son 24 saatteki asteroidler hangileri").kind, "asteroid")
         self.assertEqual(parse_query("son 3 gunde gelen hangi supernova adaylari").hours, 72)

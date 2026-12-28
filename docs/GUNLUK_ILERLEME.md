@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-28
+Ad olarak kullanılan "en parlağı / en parlakları / en parlaklar" biçimleri ("g bandında son 24 saatteki en parlağı") önceden yanıltıcı "Desteklenmeyen ifade: en" hatasıyla reddediliyordu; artık "en parlak" ile aynı sıralama olarak çözümleniyor (birim testi eklendi). Değerlendirme seti 353'ten 356 sorguya çıktı (S208-S210, desteklenen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-27
 Sayısız desteklenmeyen süre birimleri ("son ay içindeki adaylar", "son yıl", "son dakika olayları") önceden yanıltıcı "Desteklenmeyen ifade: son" hatası veriyordu; artık "Desteklenmeyen zaman birimi: ay. Saat, gün veya hafta kullanın" hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 350'den 353 sorguya çıktı (U144-U146, hepsi reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 

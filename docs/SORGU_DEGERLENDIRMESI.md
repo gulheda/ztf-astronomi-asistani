@@ -14,10 +14,10 @@ python -m tests.query_eval      # güncel sayıları yazar; bu belgedeki sayıla
 
 | Ölçüt | Sonuç |
 |---|---:|
-| Sorgu sayısı | 353 (207 desteklenen, 146 desteklenmeyen) |
-| Koşul çözümleme ve sonuç kümesi tam eşleşmesi (desteklenen) | 207/207 |
+| Sorgu sayısı | 356 (210 desteklenen, 146 desteklenmeyen) |
+| Koşul çözümleme ve sonuç kümesi tam eşleşmesi (desteklenen) | 210/210 |
 | Desteklenmeyen sorgunun açıkça reddi | 146/146 |
-| Boş sonuçlu doğru sorgu | 16 |
+| Boş sonuçlu doğru sorgu | 19 |
 | Yerel p50 / p95 (ayrıştırma + SQLite) | ≈0,07 ms / ≈0,15 ms |
 
 Plan hedefleri (≥%90 tam eşleşme, sessiz filtre kaybı yok) karşılandı. Bunlar proje kararıdır, bilimsel eşik değildir.
