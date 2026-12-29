@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-29
+Değerlendirme setine üç sorgu eklendi (S211 desteklenen: "adayları" çoğulu + tür + bant + ilk N; U147-U148 reddedilen: "r bandlı" yazımı ve "en parlak olanı" tekil seçimi). Beklenen davranış önce elle yazıldı; çözümleyici zaten doğru davrandığı için değişmedi, her iki reddedilen ifade açık hata veriyor. Set 356'dan 359 sorguya çıktı; README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-28
 Ad olarak kullanılan "en parlağı / en parlakları / en parlaklar" biçimleri ("g bandında son 24 saatteki en parlağı") önceden yanıltıcı "Desteklenmeyen ifade: en" hatasıyla reddediliyordu; artık "en parlak" ile aynı sıralama olarak çözümleniyor (birim testi eklendi). Değerlendirme seti 353'ten 356 sorguya çıktı (S208-S210, desteklenen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 

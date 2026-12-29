@@ -357,6 +357,9 @@
     {"id": "U143", "text": "hangileri", "reject": "parse", "note": "yalniz soru sozcugu; olay sorgusu degil"},
     {"id": "U144", "text": "son ay içindeki adaylar", "reject": "parse", "note": "sayisiz desteklenmeyen birim (ay); acik hata beklenir"},
     {"id": "U145", "text": "son yıl supernova adayları", "reject": "parse", "note": "sayisiz desteklenmeyen birim (yil); acik hata beklenir"},
-    {"id": "U146", "text": "son dakika olayları", "reject": "parse", "note": "sayisiz desteklenmeyen birim (dakika); acik hata beklenir"}
+    {"id": "U146", "text": "son dakika olayları", "reject": "parse", "note": "sayisiz desteklenmeyen birim (dakika); acik hata beklenir"},
+    {"id": "S211", "text": "son 36 saatteki g bandındaki supernova adayları ilk 4", "expect": {"hours": 36, "band": "g", "kind": "supernova", "limit": 4}, "note": "aday cogulu + tur + bant + ilk N"},
+    {"id": "U147", "text": "r bandlı adaylar son 2 gün", "reject": "parse", "note": "'bandli' bant yazimi desteklenmez; acik bant yazimi hatasi beklenir"},
+    {"id": "U148", "text": "son 24 saatteki supernova adaylarından en parlak olanı", "reject": "parse", "note": "'olani' tekil secim ifadesi; sessizce dusurulmez, acik hata beklenir"}
   ]
 }
