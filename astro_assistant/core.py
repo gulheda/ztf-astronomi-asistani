@@ -181,7 +181,7 @@ def parse_query(text):
             raise ValueError("Tür sözcüğü bulunma/ayrılma hâlinde desteklenmez: '%s'. Yalın veya belirtme hâli kullanın. Örnek: Son 24 saatteki supernovalar" % token)
         elif token in fillers:
             recognized = recognized or token not in weak_fillers
-        elif token in ("olmayan", "olmayanlar", "degil", "haric", "disinda", "gozlenmemis", "gozlenmeyen", "gozlenmeyenler"):
+        elif token in ("olmayan", "olmayanlar", "olmayani", "olmayanlari", "degil", "haric", "harici", "disinda", "disindaki", "disindakiler", "disindakileri", "gozlenmemis", "gozlenmeyen", "gozlenmeyenler"):
             raise ValueError("Olumsuzlama veya hariç tutma desteklenmez: '%s'. Yalnızca istenen tür ve bandı yazın. Örnek: Son 24 saatteki supernovalar" % token)
         elif token in ("parlak", "parlaklar"):
             raise ValueError("Parlaklık sıfatı tek başına desteklenmez: '%s'. Sıralama için 'en parlak' yazın. Örnek: Son 24 saatteki en parlak olaylar" % token)

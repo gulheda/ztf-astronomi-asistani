@@ -319,7 +319,9 @@ class AssistantTests(unittest.TestCase):
 
     def test_negation_and_count_have_clear_errors(self):
         for text in ("son 24 saatteki supernova olmayanlar", "supernova olmayan olaylar",
-                     "son 24 saatteki supernovalar haric", "son 24 saatteki asteroid degil"):
+                     "son 24 saatteki supernovalar haric", "son 24 saatteki asteroid degil",
+                     "g bandı dışındaki adaylar", "g bandı harici adaylar",
+                     "supernova olmayanları göster", "son 24 saatte asteroid dışındakiler"):
             with self.assertRaises(ValueError) as ctx:
                 parse_query(text)
             self.assertIn("Olumsuzlama veya hariç tutma desteklenmez", str(ctx.exception))

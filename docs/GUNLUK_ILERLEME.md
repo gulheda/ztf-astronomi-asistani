@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-30
+Hariç tutma biçimleri ("g bandı dışındaki adaylar", "g bandı harici adaylar", "supernova olmayanları", "asteroid dışındakiler") önceden yanıltıcı "Desteklenmeyen ifade: disindaki" hatası veriyordu; artık "Olumsuzlama veya hariç tutma desteklenmez" hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 359'dan 363 sorguya çıktı (U149-U152, hepsi reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-29
 Değerlendirme setine üç sorgu eklendi (S211 desteklenen: "adayları" çoğulu + tür + bant + ilk N; U147-U148 reddedilen: "r bandlı" yazımı ve "en parlak olanı" tekil seçimi). Beklenen davranış önce elle yazıldı; çözümleyici zaten doğru davrandığı için değişmedi, her iki reddedilen ifade açık hata veriyor. Set 356'dan 359 sorguya çıktı; README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 
