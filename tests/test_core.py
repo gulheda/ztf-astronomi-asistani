@@ -25,6 +25,15 @@ class AssistantTests(unittest.TestCase):
             self.assertIn("Sıralama yönü/biçimi desteklenmez", str(ctx.exception), text)
         self.assertEqual(parse_query("son 24 saatteki en yeni olaylar").order, "recent")
 
+    def test_sort_criterion_phrases_get_specific_error(self):
+        for text in ("son 24 saatteki olayları tarihe göre sırala", "son 24 saatteki adayları parlaklığa göre göster",
+                     "son 24 saatteki adayları parlaklık sırasına göre", "son 24 saatteki ilk 3 aday sıralı",
+                     "son 24 saatteki olayları sırala"):
+            with self.assertRaises(ValueError) as ctx:
+                parse_query(text)
+            self.assertIn("Sıralama ölçütü seçilemez", str(ctx.exception), text)
+        self.assertEqual(parse_query("son 24 saatteki en parlak olaylar").order, "brightest")
+
     def test_en_son_n_means_newest_n(self):
         q = parse_query("son 24 saatteki en son 5 olay")
         self.assertEqual((q.hours, q.order, q.limit), (24, "recent", 5))

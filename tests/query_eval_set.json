@@ -364,6 +364,9 @@
     {"id": "U149", "text": "g bandı dışındaki adaylar", "reject": "parse", "note": "'disindaki' hariç tutma; olumsuzlama hatası beklenir"},
     {"id": "U150", "text": "g bandı harici adaylar", "reject": "parse", "note": "'harici' hariç tutma; olumsuzlama hatası beklenir"},
     {"id": "U151", "text": "supernova olmayanları göster", "reject": "parse", "note": "'olmayanlari' belirtme hali; olumsuzlama hatası beklenir"},
-    {"id": "U152", "text": "son 24 saatte asteroid dışındakiler", "reject": "parse", "note": "'disindakiler' hariç tutma; olumsuzlama hatası beklenir"}
+    {"id": "U152", "text": "son 24 saatte asteroid dışındakiler", "reject": "parse", "note": "'disindakiler' hariç tutma; olumsuzlama hatası beklenir"},
+    {"id": "U153", "text": "son 24 saatteki olayları tarihe göre sırala", "reject": "parse", "note": "'tarihe göre sırala' ölçüt seçimi desteklenmez; açık sıralama hatası beklenir"},
+    {"id": "U154", "text": "son 24 saatteki adayları parlaklık sırasına göre göster", "reject": "parse", "note": "'sırasına göre' ölçüt seçimi desteklenmez"},
+    {"id": "U155", "text": "son 24 saatteki ilk 3 aday sıralı", "reject": "parse", "note": "'sıralı' ölçüt seçimi desteklenmez"}
   ]
 }

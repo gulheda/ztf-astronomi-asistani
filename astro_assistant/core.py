@@ -87,6 +87,9 @@ def parse_query(text):
     direction = re.search(r"\ben\s+(?:parlaktan|yeniden|eski\w*|sonuktan|soluktan|zayiftan)\b", text)
     if direction:
         raise ValueError("Sıralama yönü/biçimi desteklenmez: '%s'. Yalnızca 'en parlak' ve varsayılan yeni-önce sıralama kullanılabilir. Örnek: Son 24 saatteki en parlak olaylar" % direction[0])
+    criterion = re.search(r"\b(?:sirala\w*|sirasin\w*|sirali|gore)\b", text)
+    if criterion:
+        raise ValueError("Sıralama ölçütü seçilemez: '%s'. Yalnızca 'en parlak' ve varsayılan yeni-önce sıralama kullanılabilir. Örnek: Son 24 saatteki en parlak olaylar" % criterion[0])
     # "5 tane asteroid", "uc adet aday": "ilk N" olmadan verilen adet de sonuc sayisidir.
     counted = re.search(r"(?<!ilk )(?<!parlak )(?<!yeni )\b(\d+|" + "|".join(NUMBER_WORDS) + r")\s+(?:tane(?:si|sini)?|adet)\b", text)
     if counted:

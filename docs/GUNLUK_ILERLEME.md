@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2026-12-31
+"Tarihe göre sırala", "parlaklığa göre göster", "parlaklık sırasına göre", "sıralı" gibi sıralama ölçütü ifadeleri önceden yanıltıcı "Desteklenmeyen ifade: tarihe" hatası veriyordu; artık "Sıralama ölçütü seçilemez ... yalnızca 'en parlak' ve varsayılan yeni-önce" hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 363'ten 366 sorguya çıktı (U153-U155, hepsi reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-30
 Hariç tutma biçimleri ("g bandı dışındaki adaylar", "g bandı harici adaylar", "supernova olmayanları", "asteroid dışındakiler") önceden yanıltıcı "Desteklenmeyen ifade: disindaki" hatası veriyordu; artık "Olumsuzlama veya hariç tutma desteklenmez" hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 359'dan 363 sorguya çıktı (U149-U152, hepsi reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 
