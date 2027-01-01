@@ -243,6 +243,14 @@ class AssistantTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Skor, olasılık veya büyüklük süzmesi desteklenmez: '%s'" % word):
                 parse_query(q)
 
+    def test_real_bogus_class_filter_gives_clear_error(self):
+        for q, word in (("son 24 saatteki sahte olaylar", "sahte"),
+                        ("son 2 gunde bogus adaylar", "bogus"),
+                        ("son 24 saatte yapay olmayan adaylar", "yapay"),
+                        ("artefakt adaylar", "artefakt")):
+            with self.assertRaisesRegex(ValueError, "Gerçek/sahte sınıf süzmesi desteklenmez: '%s'" % word):
+                parse_query(q)
+
     def test_ortaya_cikan_filler(self):
         self.assertEqual(parse_query("son 24 saatte ortaya cikan olaylari goster").hours, 24)
         self.assertEqual(parse_query("son 3 gunde ortaya cikan supernovalar").kind, "supernova")

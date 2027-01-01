@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2027-01-01
+"Sahte/bogus/yapay/artefakt" sözcükleri önceden yanıltıcı "Desteklenmeyen ifade" hatası veriyordu; artık "Gerçek/sahte sınıf süzmesi desteklenmez" hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 366'dan 369 sorguya çıktı (U156-U158, hepsi reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2026-12-31
 "Tarihe göre sırala", "parlaklığa göre göster", "parlaklık sırasına göre", "sıralı" gibi sıralama ölçütü ifadeleri önceden yanıltıcı "Desteklenmeyen ifade: tarihe" hatası veriyordu; artık "Sıralama ölçütü seçilemez ... yalnızca 'en parlak' ve varsayılan yeni-önce" hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 363'ten 366 sorguya çıktı (U153-U155, hepsi reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 

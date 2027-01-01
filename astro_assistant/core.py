@@ -194,6 +194,8 @@ def parse_query(text):
             raise ValueError("Takvim dönemi veya belirsiz zaman desteklenmez: '%s'. Göreli süre yazın. Örnek: Son 24 saatteki olaylar" % token)
         elif token in ("skor", "skoru", "skorlu", "skorun", "olasilik", "olasiligi", "olasilikli", "magnitud", "magnitude", "buyukluk", "buyuklugu"):
             raise ValueError("Skor, olasılık veya büyüklük süzmesi desteklenmez: '%s'. Yalnızca tür, bant, süre ve sıralama yazın. Örnek: Son 24 saatteki en parlak olaylar" % token)
+        elif token in ("sahte", "sahteler", "bogus", "yapay", "yapaylar", "artefakt", "artefaktlar"):
+            raise ValueError("Gerçek/sahte sınıf süzmesi desteklenmez: '%s'. Yalnızca tür, bant, süre ve sıralama yazın. Örnek: Son 24 saatteki olaylar" % token)
         elif token in ("sayisi", "sayisini", "kac", "kactir"):
             raise ValueError("Sayım sorusu desteklenmez: '%s'. Olayları listeleyin. Örnek: Son 24 saatteki olaylar" % token)
         elif token in ("var", "yok", "mi", "mu"):

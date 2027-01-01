@@ -367,6 +367,9 @@
     {"id": "U152", "text": "son 24 saatte asteroid dışındakiler", "reject": "parse", "note": "'disindakiler' hariç tutma; olumsuzlama hatası beklenir"},
     {"id": "U153", "text": "son 24 saatteki olayları tarihe göre sırala", "reject": "parse", "note": "'tarihe göre sırala' ölçüt seçimi desteklenmez; açık sıralama hatası beklenir"},
     {"id": "U154", "text": "son 24 saatteki adayları parlaklık sırasına göre göster", "reject": "parse", "note": "'sırasına göre' ölçüt seçimi desteklenmez"},
-    {"id": "U155", "text": "son 24 saatteki ilk 3 aday sıralı", "reject": "parse", "note": "'sıralı' ölçüt seçimi desteklenmez"}
+    {"id": "U155", "text": "son 24 saatteki ilk 3 aday sıralı", "reject": "parse", "note": "'sıralı' ölçüt seçimi desteklenmez"},
+    {"id": "U156", "text": "son 24 saatteki sahte olaylar", "reject": "parse", "note": "gerçek/sahte sınıf süzmesi sorguda desteklenmez; açık hata beklenir"},
+    {"id": "U157", "text": "son 2 günde bogus adaylar", "reject": "parse", "note": "'bogus' sınıf süzmesi; açık hata beklenir"},
+    {"id": "U158", "text": "son 24 saatte yapay olmayan adaylar", "reject": "parse", "note": "'yapay' sınıf süzmesi (ilk reddedilen sözcük); açık hata beklenir"}
   ]
 }
