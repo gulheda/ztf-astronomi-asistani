@@ -1,5 +1,8 @@
 # Günlük ilerleme
 
+## 2027-01-02
+"Hepsi / hepsini" sözcüğü ("son 24 saatteki olayların hepsi", "supernovaların hepsini göster") önceden yanıltıcı "Desteklenmeyen ifade: hepsi" hatasıyla reddediliyordu; artık dolgu sözcük sayılıyor (tek başına "hepsi" yine reddedilir, birim testi eklendi). Değerlendirme seti 369'dan 371 sorguya çıktı (S212-S213, desteklenen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
+
 ## 2027-01-01
 "Sahte/bogus/yapay/artefakt" sözcükleri önceden yanıltıcı "Desteklenmeyen ifade" hatası veriyordu; artık "Gerçek/sahte sınıf süzmesi desteklenmez" hatası veriyor (davranış değişmedi, yine reddediliyor; birim testi eklendi). Değerlendirme seti 366'dan 369 sorguya çıktı (U156-U158, hepsi reddedilen; beklenen davranış önce elle yazıldı); README, DURUM.md ve SORGU_DEGERLENDIRMESI.md sayıları ölçüme göre güncellendi.
 

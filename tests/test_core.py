@@ -273,6 +273,12 @@ class AssistantTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             parse_query("son 24 saatte hangi olaylar bogus")
 
+    def test_hepsi_is_weak_filler(self):
+        self.assertEqual(parse_query("son 24 saatteki olaylarin hepsi").hours, 24)
+        self.assertEqual(parse_query("son 3 gundeki supernovalarin hepsini goster").kind, "supernova")
+        with self.assertRaises(ValueError):
+            parse_query("hepsi")
+
     def test_formal_imperative_and_aorist_question_fillers(self):
         self.assertEqual(parse_query("son 24 saatteki olaylari goruntuleyin").hours, 24)
         self.assertEqual(parse_query("son 24 saatteki supernovalari listeleyiniz").kind, "supernova")
